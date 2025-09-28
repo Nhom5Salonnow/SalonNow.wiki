@@ -1,6 +1,6 @@
 Welcome to the SalonNow wiki!
 
-**6.Evaluate survey and market research results**
+# **6.Evaluate survey and market research results**
 ## 6.1. Survey Completion
 - **Time of closure**: 12:00 – 24/09/2025  
 - **Responses collected**: 61  
