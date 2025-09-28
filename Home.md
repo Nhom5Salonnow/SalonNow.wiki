@@ -4,7 +4,7 @@ Welcome to the SalonNow wiki!
 ## 6.1. Hoàn thành khảo sát
 - **Thời gian kết thúc**: 12:00 – 24/09/2025  
 - **Số phản hồi thu thập được**: 61  
-## 6.2. Visualizing data with tables and charts
+## 6.2. Trực quan hóa dữ liệu bằng biểu đồ
 <img width="770" height="318" alt="image" src="https://github.com/user-attachments/assets/ac27dacb-3df8-4f33-b860-03fbdd842790" />
 <img width="779" height="321" alt="image" src="https://github.com/user-attachments/assets/a473aace-c54d-498a-8276-a27a823b9be9" />
 <img width="772" height="341" alt="image" src="https://github.com/user-attachments/assets/de7aa39b-ae4d-4c3f-a9db-e8c556bab311" />
