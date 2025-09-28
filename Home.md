@@ -1,9 +1,9 @@
 Welcome to the SalonNow wiki!
 
-# **6.Evaluate survey and market research results**
-## 6.1. Survey Completion
-- **Time of closure**: 12:00 – 24/09/2025  
-- **Responses collected**: 61  
+# **6.Đánh giá kết quả khảo sát và nghiên cứu thị trường**
+## 6.1. Hoàn thành khảo sát
+- **Thời gian kết thúc**: 12:00 – 24/09/2025  
+- **Số phản hồi thu thập được**: 61  
 ## 6.2. Visualizing data with tables and charts
 <img width="770" height="318" alt="image" src="https://github.com/user-attachments/assets/ac27dacb-3df8-4f33-b860-03fbdd842790" />
 <img width="779" height="321" alt="image" src="https://github.com/user-attachments/assets/a473aace-c54d-498a-8276-a27a823b9be9" />
@@ -24,45 +24,37 @@ Welcome to the SalonNow wiki!
 <img width="778" height="321" alt="image" src="https://github.com/user-attachments/assets/874ae6e3-0505-4fe3-9365-492661827f4d" />
 <img width="778" height="321" alt="image" src="https://github.com/user-attachments/assets/da8576ab-89e1-432d-8c76-db3262fb5fa8" />
 
-## 6.3.  Extracting Insights and Evaluating Initial Assumptions
+## 6.3.  Trích xuất insight và đánh giá các giả định ban đầu
 
-Description: 52.5% of respondents do not book appointments in advance when using hair salon services. However, 87.6% of them still consider advance booking necessary at least to some extent. Among booking methods, 31.3% prefer using a mobile application, making it the most popular choice. Regarding interest levels, around 75% show medium to high interest in using a booking app (37.5% expressed strong interest with scores of 4–5, 37.5% remained neutral), while about 21.9% selected scores of 1–2 or “Not interested,” indicating skepticism or lack of interest.
-
-⇒ Insight:
-
-- This result contradicts the initial assumption that most customers already had a habit of booking in advance and were ready to adopt a mobile app. In reality, the booking habit is not yet common, but the potential demand is high. The app should play a role in encouraging and “educating the market,” creating incentives for customers to form the habit through reminders, promotions, and a convenient experience. This is also a new insight not considered before the survey.
-
-- Furthermore, the preference for mobile booking aligns with the group’s original assumption. However, the willingness to use an app is not yet strong. Therefore, the app must provide additional features and promotions to strengthen customer motivation.
-
-Description: 47.5% of respondents do book appointments before visiting a salon, with about 69% doing so every few months. The most common channels are messaging the salon’s fanpage (34.5%) and using a mobile app (31%). However, cancellations or rescheduling are frequent, affecting 58.6% of customers. When unable to secure their preferred time slot, 55.2% of customers reported switching to another salon.
+Mô tả: 52.5% người tham gia khảo sát không đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này cảm thấy việc cần thiết đặt trước từ trung bình trở lên , chiếm 87,6%. Bên cạnh đó, 31.3% sử dụng ứng dụng di động để đặt được lựa chọn nhiều nhất giữa các phương thức. Mức độ quan tâm sử dụng ứng dụng đặt lịch đa phần từ mức trung bình trở lên, chiếm khoảng 75% (trong đó 37,5% thể hiện mức độ quan tâm cao (4–5 điểm), 37,5 % ở mức trung lập ), nhưng khoảng 21,9% chọn 1–2 hoặc Không, nghĩa là còn sự hoài nghi hoặc không quan tâm.
 
 ⇒ Insight:
 
-- This result contradicts the initial assumption that customers book appointments mainly to avoid waiting and thus remain loyal to the salon. In reality, although many customers do book, they are not fully loyal and are willing to switch if the booking is unreliable.
+- Kết quả này khác với giả định ban đầu cho rằng phần lớn khách hàng đã có thói quen đặt lịch và sẵn sàng sử dụng ứng dụng. Như vậy, hành vi đặt lịch chưa thực sự phổ biến, song nhu cầu tiềm năng lại cao. Ứng dụng cần đóng vai trò khuyến khích và “giáo dục thị trường”, tạo động lực hình thành thói quen thông qua tính năng nhắc nhở, ưu đãi và trải nghiệm thuận tiện. Đây cũng là một insight mới mà nhóm chưa nghĩ đến trước khảo sát.
 
-- This leads to an important adjustment: the app must focus on building a professional, transparent, and stable booking system to minimize cancellations and rescheduling, thereby building trust and maintaining customer loyalty.
+- Ngoài ra, mọi người ưa thích việc sử dụng ứng dụng di động để đặt phù hợp với giả định ban đầu của nhóm. Tuy nhiên, sự mong muốn sử dụng ứng dụng đặt lịch nhưng không quá mạnh mẽ. Do vậy, ứng dụng cần bổ sung thêm các tính năng, khuyến mãi để tăng tính thuyết phục mọi người hơn. 
 
-- A new insight is that reliability in keeping appointments is the key factor influencing loyalty—more important than mere convenience.
-
-Description: 42.6% of customers want to receive notifications via text message, 62.3% do not want to place a deposit to reserve a spot, 77% want to select their preferred staff, 68.9% want to enter their own preferred time slot, 93.4% want to choose the type of service in advance, and 95.1% require knowing the price beforehand. Additionally, 90.2% consider a waiting list necessary, and 80.3% want the list to operate fairly, prioritizing customers on a first-come, first-served basis.
+Mô tả: 47.5% người tham gia khảo sát đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này thường vài tháng đặt một lần, khoảng 69%, và thường nhắn tin cho fanpage để đặt, hoặc sử dụng ứng dụng di động, lần lượt chiếm 34.5% và 31%. Dù đã đặt lịch nhưng việc bị hủy/ thay đổi lịch vẫn xảy ra và chiếm phần trăm cao - 58.6%. Khi không được đặt được lịch mong muốn, 55,2 % mọi người sẽ tìm salon khác phù hợp với lịch của mình hơn. 
 
 ⇒ Insight:
 
-- This result contradicts the initial assumption that customers only need basic booking features. In reality, customer expectations are much higher, with strong demand for personalization (selecting staff, services, time slots) and transparency (clear pricing, fair waiting list).
+- Kết quả này khác với giả định ban đầu cho rằng khách hàng đặt lịch để tránh chờ đợi và sẽ gắn bó lâu dài với salon. Thực tế cho thấy, mặc dù khách hàng có đặt lịch, nhưng họ không trung thành tuyệt đối và dễ dàng chuyển sang nơi khác nếu lịch hẹn không đảm bảo. Điều này dẫn đến một điều chỉnh quan trọng: ứng dụng cần tập trung vào việc xây dựng hệ thống đặt lịch chuyên nghiệp, minh bạch và ổn định để hạn chế tối đa tình trạng hủy/hoãn, từ đó tạo dựng niềm tin và duy trì sự gắn bó của khách hàng.
 
-- This requires an important adjustment: the app should be designed as a comprehensive booking platform, not only for service selection but also for empowering customers with greater control and transparency.
+- Đồng thời, một insight mới được rút ra là sự tin cậy trong việc giữ lịch hẹn chính là yếu tố quyết định lòng trung thành của khách hàng, quan trọng hơn cả yếu tố tiện lợi.
 
-- A new insight is that trust strongly depends on the fairness of the waiting list. Customers expect not just the presence of a queue but also a transparent and equitable mechanism. This feature should be treated as a core element for differentiation and retention, rather than a minor add-on.
+Mô tả: “42,6% mọi người muốn nhận thông báo thông qua tin nhắn, 62,3% không muốn đặt cọc, 77% muốn chọn nhân viên phục vụ, 68,9% muốn tự nhập khung giờ đặt lịch, 93,4% cần chọn loại dịch vụ trước, 95,1% cần biết trước giá tiền,  mức độ cảm thấy cần thấy cần thiết khi áp dụng danh sách chờ từ trung bình trở lên chiếm 90,2%. Bên cạnh đó, nếu có nhiều người cùng chờ thì việc ưu tiên ngươi sớm hơn chiếm 80,3%. ”
 
+⇒ Insight:
 
+- Kết quả này khác với giả định ban đầu cho rằng khách hàng chỉ cần tính năng đặt lịch cơ bản. Thực tế cho thấy kỳ vọng của khách hàng cao hơn nhiều, với yêu cầu cá nhân hóa trải nghiệm (chọn nhân viên, dịch vụ, khung giờ) và tính minh bạch về giá cả. Điều này dẫn tới điều chỉnh quan trọng: ứng dụng cần được thiết kế như một nền tảng đặt lịch toàn diện, không chỉ giúp chọn dịch vụ mà còn đáp ứng nhu cầu kiểm soát và minh bạch thông tin của khách hàng.
 
+- Đồng thời, một insight mới được rút ra là yếu tố niềm tin nằm ở cơ chế danh sách chờ: khách hàng không chỉ muốn có danh sách chờ, mà còn yêu cầu sự công bằng, minh bạch trong cách ưu tiên. Đây là tính năng cốt lõi tạo ra sự khác biệt và giữ chân khách hàng, chứ không đơn thuần là tiện ích bổ sung.
 
-
-## 6.4. Self-Assessment of the Survey Process
-- **Response achievement**: Reached ~60% of the expected responses (target: 80%).  
-- **Limitations**:  
-  - Survey was mostly shared among acquaintances, not widely distributed to the actual salon customer base.  
-- **Lessons Learned**:  
-  - Improve survey distribution channels to target the right audience (frequent salon customers).  
-  - Simplify survey questions for better participation.  
-  - Provide incentives (discounts, small gifts) to increase response rate.   
+## 6.4. Tự đánh giá quy trình khảo sát
+- **Mức độ đạt phản hồi**: Đạt khoảng ~60% so với số phản hồi kỳ vọng (mục tiêu: 80%).
+- **Hạn chế**:  
+  - Khảo sát chủ yếu được chia sẻ trong nhóm quen biết, chưa được phân phối rộng rãi đến đúng đối tượng là khách hàng salon thực tế.
+- **Bài học rút ra**:  
+  - Cải thiện kênh phân phối khảo sát để tiếp cận đúng đối tượng (khách hàng thường xuyên của salon).
+  - Đơn giản hóa câu hỏi khảo sát để tăng tỷ lệ tham gia. 
+  - Cung cấp khuyến khích (giảm giá, quà tặng nhỏ) nhằm tăng số lượng phản hồi. 
