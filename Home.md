@@ -78,50 +78,29 @@ Về trải nghiệm:
 
 # **7.Nghiên cứu các giải pháp đã có**
 ## 7.1. Xác định mục tiêu nghiên cứu
-<html>
-<body>
-<!--StartFragment--><p>Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:</p>
-<p>Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.</p>
-<p>Vấn đề 2: 95.1% cần biết giá trước, 93.4% cần chọn loại dịch vụ chứng tỏ khách hàng cần minh bạch thông tin dịch vụ.</p>
-<p>Vấn đề 3: 77% muốn chọn nhân viên, 68.9% muốn tự nhập khung giờ cho thấy nhu cầu trong việc lựa chọn gói phục vụ theo yêu thích</p>
-<p>Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh bạch; 58.6% từng bị hủy/thay đổi lịch.</p>
-<p>Để đánh giá khả năng giải quyết những vấn đề trên, nhóm tiến hành phân tích một số giải pháp hiện có trên thị trường. Kết quả được tổng hợp như sau:</p>
+Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:
 
-Giải pháp | Điểm mạnh | Điểm yếu | Khoảng trống
--- | -- | -- | --
-Đặt lịch qua fanpage / chat trực tiếp | - Dễ tiếp cận, hầu hết salon đều có fanpage. |   |  
+Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.
 
+Vấn đề 2: 95.1% cần biết giá trước, 93.4% cần chọn loại dịch vụ chứng tỏ khách hàng cần minh bạch thông tin dịch vụ.
 
-<ul>
-<li>Khách quen với thao tác nhắn tin.</li>
-<li>Không cần cài thêm app. | - Dữ liệu phân tán, khó quản lý.</li>
-<li>Dễ trùng lịch, thiếu đồng bộ.</li>
-<li>Không có nhắc lịch, danh sách chờ. | - Thiếu <strong>cá nhân hóa</strong> (chọn nhân viên, khung giờ).</li>
-<li>Không đảm bảo <strong>minh bạch</strong> (giá, chính sách).</li>
-<li>Không xử lý <strong>hủy/hoãn</strong> hiệu quả. |
-| <strong>Đặt lịch qua gọi điện</strong> | - Tương tác trực tiếp, trao đổi cụ thể.</li>
-<li>Phù hợp khách lớn tuổi. | - Phụ thuộc nhân viên nghe máy.</li>
-<li>Dễ sai sót, thiếu bản ghi.</li>
-<li>Không linh hoạt khi nhiều khách gọi. | - Thiếu <strong>tính minh bạch và tự chủ</strong> cho khách.</li>
-<li>Không có danh sách chờ, chính sách ưu tiên. |
-| <strong>Ứng dụng đặt lịch có sẵn (spa/salon phổ biến)</strong> | - Có sẵn nhiều tính năng chuẩn (dịch vụ, giá, chọn giờ).</li>
-<li>Tích hợp nhắc lịch, quản lý nhân viên.</li>
-<li>UX tốt hơn chat/gọi điện. | - Thiết kế chung, chưa tối ưu cho salon tóc.</li>
-<li>Khó áp dụng cho salon nhỏ.</li>
-<li>Chi phí có thể cao. | - Thiếu <strong>tùy biến sâu</strong> cho khách trẻ (UX, ưu đãi).</li>
-<li>Chưa có <strong>danh sách chờ công bằng</strong>.</li>
-<li>Giữ chân khách (giảm hủy/hoãn) còn hạn chế. |
-| <strong>Ứng dụng tự phát triển nội bộ (salon lớn)</strong> | - Toàn quyền tùy biến tính năng.</li>
-<li>Tích hợp sâu với hệ thống quản lý. | - Chỉ phù hợp salon lớn có nguồn lực.</li>
-<li>Khó nhân rộng, chi phí cao.</li>
-<li>UX có thể kém thân thiện. | - Không phù hợp <strong>salon nhỏ/lẻ</strong>.</li>
-<li>Khó đảm bảo <strong>chi phí hợp lý</strong> khi phổ cập rộng. |</li>
-</ul>
-<p>Đề tài của chúng em sẽ tập trung vào các hướng giải quyết tối ưu nhất các vấn đề mà giải pháp hiện có trên thị trường chưa đáp ứng được thông qua ứng dụng sẽ thực hiện đầy đủ về mặt:</p>
-<p>(1) khuyến khích khách hàng hình thành thói quen đặt trước</p>
-<p>(2) đảm bảo tính minh bạch về dịch vụ và giá cả</p>
-<p>(3) cho phép cá nhân hóa trải nghiệm đặt lịch theo nhu cầu riêng</p>
-<p>(4) xử lý danh sách chờ công bằng, đồng thời giảm thiểu tình trạng hủy/hoãn thông qua cơ chế tin cậy</p>
-<!-- notionvc: 2dceb59f-f256-4a1f-98b4-548d46471d6c --><!--EndFragment-->
-</body>
-</html>
+Vấn đề 3: 77% muốn chọn nhân viên, 68.9% muốn tự nhập khung giờ cho thấy nhu cầu trong việc lựa chọn gói phục vụ theo yêu thích
+
+Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh bạch; 58.6% từng bị hủy/thay đổi lịch.
+
+Để đánh giá khả năng giải quyết những vấn đề trên, nhóm tiến hành phân tích một số giải pháp hiện có trên thị trường. Kết quả được tổng hợp như sau:
+| Giải pháp | Điểm mạnh | Điểm yếu | Khoảng trống |
+| --- | --- | --- | --- |
+| **Đặt lịch qua fanpage / chat trực tiếp** | - Dễ tiếp cận, hầu hết salon đều có fanpage.<br>- Khách quen với thao tác nhắn tin.<br>- Không cần cài thêm app. | - Dữ liệu phân tán, khó quản lý.<br>- Dễ trùng lịch, thiếu đồng bộ.<br>- Không có nhắc lịch, danh sách chờ. | - Thiếu **cá nhân hóa** (chọn nhân viên, khung giờ).<br>- Không đảm bảo **minh bạch** (giá, chính sách).<br>- Không xử lý **hủy/hoãn** hiệu quả. |
+| **Đặt lịch qua gọi điện** | - Tương tác trực tiếp, trao đổi cụ thể.<br>- Phù hợp khách lớn tuổi. | - Phụ thuộc nhân viên nghe máy.<br>- Dễ sai sót, thiếu bản ghi.<br>- Không linh hoạt khi nhiều khách gọi. | - Thiếu **tính minh bạch và tự chủ** cho khách.<br>- Không có danh sách chờ, chính sách ưu tiên. |
+| **Ứng dụng đặt lịch có sẵn (spa/salon phổ biến)** | - Có sẵn nhiều tính năng chuẩn (dịch vụ, giá, chọn giờ).<br>- Tích hợp nhắc lịch, quản lý nhân viên.<br>- UX tốt hơn chat/gọi điện. | - Thiết kế chung, chưa tối ưu cho salon tóc.<br>- Khó áp dụng cho salon nhỏ.<br>- Chi phí có thể cao. | - Thiếu **tùy biến sâu** cho khách trẻ (UX, ưu đãi).<br>- Chưa có **danh sách chờ công bằng**.<br>- Giữ chân khách (giảm hủy/hoãn) còn hạn chế. |
+| **Ứng dụng tự phát triển nội bộ (salon lớn)** | - Toàn quyền tùy biến tính năng.<br>- Tích hợp sâu với hệ thống quản lý. | - Chỉ phù hợp salon lớn có nguồn lực.<br>- Khó nhân rộng, chi phí cao.<br>- UX có thể kém thân thiện. | - Không phù hợp **salon nhỏ/lẻ**.<br>- Khó đảm bảo **chi phí hợp lý** khi phổ cập rộng. |
+
+Đề tài của chúng em sẽ tập trung vào các hướng giải quyết tối ưu nhất các vấn đề mà giải pháp hiện có trên thị trường chưa đáp ứng được thông qua ứng dụng sẽ thực hiện đầy đủ về mặt:
+* (1) khuyến khích khách hàng hình thành thói quen đặt trước
+
+* (2) đảm bảo tính minh bạch về dịch vụ và giá cả
+
+* (3) cho phép cá nhân hóa trải nghiệm đặt lịch theo nhu cầu riêng
+
+* (4) xử lý danh sách chờ công bằng, đồng thời giảm thiểu tình trạng hủy/hoãn thông qua cơ chế tin cậy
