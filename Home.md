@@ -164,6 +164,7 @@ Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm h
     - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Điểm trừ: không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
 
 2. **Bảng tổng hợp so sánh theo tiêu chí**.
+
 | Tiêu chí                                                        | Vio                  | Fresha   |
 |-----------------------------------------------------------------|----------------------|----------|
 | Hiển thị giá trước khi đặt                                      | Có                   | Có       |
