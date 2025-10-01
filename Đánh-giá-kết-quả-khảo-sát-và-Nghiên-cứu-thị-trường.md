@@ -177,9 +177,10 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 | Fresha    | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
 
 **Nhận xét:**
-    - Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
-    - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Tuy nhiên, không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
-    - Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những insign từ khảo sát với những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
+
+- Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
+- Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Tuy nhiên, không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
+- Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những insign từ khảo sát với những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
 
 **Kết luận:**
 
