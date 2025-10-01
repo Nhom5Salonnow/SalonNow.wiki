@@ -132,4 +132,25 @@ Về trải nghiệm:
   <img src="https://github.com/user-attachments/assets/55cd7d20-dc7f-4ea6-bc2f-66e84adbe724" alt="v4" width="200"/>
 </p>
 
+- Fresha:
+    - Giao diện đơn giản, mượt mà.
+    - Có đầy đủ thông tin của các salon.
+    - Có phần đánh giá giúp người dùng lựa chọn kỹ càng.
+    - Có tích hợp các tiện ích như đề xuất các cửa hàng vừa lựa chọn, chọn nhân viên.
+    - Tuy nhiên sau khi đặt thì bị lỗi khi xem lại thông tin chỗ đặt.
+    - Không cho phép hủy chỗ.
+    - Không có giao diện quản lý trên app.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9edd3f62-6815-46f5-a832-26644c1b4fdf" alt="f6" width="200"/>
+  <img src="https://github.com/user-attachments/assets/f2f49098-e1e0-4079-88da-f7e9a9416343" alt="f4" width="200"/>
+  <img src="https://github.com/user-attachments/assets/70b548f2-81ae-488a-93c7-4f20fe24d4b7" alt="f5" width="200"/>
+  <img src="https://github.com/user-attachments/assets/cc681a3b-b4d1-404e-9524-f5772aee18a4" alt="f3" width="200"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1c7f918b-bdcc-48d1-beaf-83614022fad9" alt="f1" width="200"/>
+  <img src="https://github.com/user-attachments/assets/7d25a263-a737-426d-b6b9-832d06822b80" alt="f2" width="200"/>
+</p>
+
 
