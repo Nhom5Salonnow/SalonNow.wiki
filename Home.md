@@ -125,10 +125,11 @@ Về trải nghiệm:
     - Cho phép đặt lịch trước rồi thu thập thông tin sau, có xác thực qua OTP để đảm bảo đúng người đặt.
     - Có lựa chọn dành cho người dùng đặt lịch hoặc chủ cửa hàng, gói gọn toàn bộ nhu cầu trong app.
     - Đặt lịch chỉ 3 bước rất thuận tiện, tuy nhiên không thể hiện đầy đủ thông tin cho khách hàng: Thời gian đặt, nhân viên phục vụ, cho phép đặt cọc đễ giữ chỗ.
-<p align = "center">
-<img width="1080" height="2160" alt="v1" src="https://github.com/user-attachments/assets/185e75fd-2a6c-4e6d-93bf-3f689806518a" />
-<img width="1080" height="2160" alt="v2" src="https://github.com/user-attachments/assets/d458f0cf-0735-4f81-a7b2-37bca2a62512" />
-<img width="1080" height="2160" alt="v3" src="https://github.com/user-attachments/assets/334ea676-23fb-42a7-a161-a3a33b465ed2" />
-<img width="1080" height="2160" alt="v4" src="https://github.com/user-attachments/assets/55cd7d20-dc7f-4ea6-bc2f-66e84adbe724" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/185e75fd-2a6c-4e6d-93bf-3f689806518a" alt="v1" width="250"/>
+  <img src="https://github.com/user-attachments/assets/d458f0cf-0735-4f81-a7b2-37bca2a62512" alt="v2" width="250"/>
+  <img src="https://github.com/user-attachments/assets/334ea676-23fb-42a7-a161-a3a33b465ed2" alt="v3" width="250"/>
+  <img src="https://github.com/user-attachments/assets/55cd7d20-dc7f-4ea6-bc2f-66e84adbe724" alt="v4" width="250"/>
 </p>
+
 
