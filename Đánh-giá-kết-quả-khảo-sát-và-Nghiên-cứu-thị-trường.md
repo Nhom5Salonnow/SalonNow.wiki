@@ -75,20 +75,23 @@ Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn th
 | Giải pháp | Điểm mạnh | Điểm yếu | Khoảng trống |
 | --- | --- | --- | --- |
 | **Đặt lịch qua fanpage / chat trực tiếp** | - Dễ tiếp cận, hầu hết salon đều có fanpage.<br>- Khách quen với thao tác nhắn tin.<br>- Không cần cài thêm app. | - Dữ liệu phân tán, khó quản lý.<br>- Dễ trùng lịch, thiếu đồng bộ.<br>- Không có nhắc lịch, danh sách chờ. | - Thiếu **cá nhân hóa** (chọn nhân viên, khung giờ).<br>- Không đảm bảo **minh bạch** (giá, chính sách).<br>- Không xử lý **hủy/hoãn** hiệu quả. |
-| **Đặt lịch qua gọi điện** | - Tương tác trực tiếp, trao đổi cụ thể.<br>- Phù hợp khách lớn tuổi. | - Phụ thuộc nhân viên nghe máy.<br>- Dễ sai sót, thiếu bản ghi.<br>- Không linh hoạt khi nhiều khách gọi. | - Thiếu **tính minh bạch và tự chủ** cho khách.<br>- Không có danh sách chờ, chính sách ưu tiên. |
+| **Đặt lịch qua gọi điện** | - Tương tác trực tiếp, trao đổi cụ thể.<br>- Phù hợp khách lớn tuổi. | - Phụ thuộc nhân viên nghe máy.<br>- Dễ sai sót, thiếu bản ghi.<br>- Không linh hoạt khi nhiều khách gọi. | - Thiếu **tính minh bạch và tự chủ** cho khách.<br>- Không có danh sách chờ và đảm bảo sự ưu tiên. |
 | **Ứng dụng đặt lịch có sẵn (spa/salon phổ biến)** | - Có sẵn nhiều tính năng chuẩn (dịch vụ, giá, chọn giờ).<br>- Tích hợp nhắc lịch, quản lý nhân viên.<br>- UX tốt hơn chat/gọi điện. | - Thiết kế chung, chưa tối ưu cho salon tóc.<br>- Khó áp dụng cho salon nhỏ.<br>- Chi phí có thể cao. | - Thiếu **tùy biến sâu** cho khách trẻ (UX, ưu đãi).<br>- Chưa có **danh sách chờ công bằng**.<br>- Giữ chân khách (giảm hủy/hoãn) còn hạn chế. |
-| **Ứng dụng tự phát triển nội bộ (salon lớn)** | - Toàn quyền tùy biến tính năng.<br>- Tích hợp sâu với hệ thống quản lý. | - Chỉ phù hợp salon lớn có nguồn lực.<br>- Khó nhân rộng, chi phí cao.<br>- UX có thể kém thân thiện. | - Không phù hợp **salon nhỏ/lẻ**.<br>- Khó đảm bảo **chi phí hợp lý** khi phổ cập rộng. |
+| **Ứng dụng tự phát triển nội bộ (salon lớn)** | - Toàn quyền tùy biến tính năng.<br>- Tích hợp sâu với hệ thống quản lý. | - Chỉ phù hợp salon lớn có nguồn lực.<br>- Khó nhân rộng, chi phí cao.<br>- UX có thể kém thân thiện. | - Không phù hợp **salon nhỏ/lẻ**.<br>- Khó phát triển thành ứng dụng phổ biến. |
 
 Đề tài của chúng em sẽ tập trung vào các hướng giải quyết tối ưu nhất các vấn đề mà giải pháp hiện có trên thị trường chưa đáp ứng được thông qua ứng dụng sẽ thực hiện đầy đủ về mặt:
-* (1) khuyến khích khách hàng hình thành thói quen đặt trước
+* (1) trở nên phổ biến để khuyến khích khách hàng hình thành thói quen đặt trước
 
 * (2) đảm bảo tính minh bạch về dịch vụ và giá cả
 
 * (3) cho phép cá nhân hóa trải nghiệm đặt lịch theo nhu cầu riêng
 
-* (4) xử lý danh sách chờ công bằng, đồng thời giảm thiểu tình trạng hủy/hoãn thông qua cơ chế tin cậy
-## 2.2. Xây dựng bộ tiêu chí đánh giá
-Bảng A — Nhóm Tính năng (Functional).
+* (4) tạo sự tin cậy cho khách hàng giảm thiểu hủy/hoãn khi đặt lịch
+
+* (5) xử lý danh sách chờ công bằng
+
+## 2.2. Bộ tiêu chí đánh giá
+Nhóm Tính năng (Functional).
 | Tiêu chí | Thang đo | Lý do |
 | --- | --- | --- |
 | **Hiển thị giá trước khi đặt** | Có / Không | 95.1% người tham gia cần biết giá trước → minh bạch giá là yêu cầu cơ bản. |
@@ -101,7 +104,7 @@ Bảng A — Nhóm Tính năng (Functional).
 | **Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)** | Có / Không | Minh bạch dịch vụ (mô tả + giá + thời lượng) đáp ứng 93.4%–95.1% yêu cầu. |
 | **Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)** | Thấp / Trung bình / Cao | Trùng lịch và quản lý kém là nguyên nhân dẫn đến hủy/nhầm lịch → cần đồng bộ cho vận hành. |
 ---
-Bảng B — Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
+Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
 | Tiêu chí | Thang đo | Lý do |
 |----------|-----------|-------|
 | Dễ sử dụng — thao tác đặt nhanh | 1–5 (1 = rất khó → 5 = rất dễ) | 52.5% hiện không đặt trước → UX đơn giản là điều kiện cần để khuyến khích dùng app. |
@@ -111,12 +114,12 @@ Bảng B — Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
 | Kênh hỗ trợ khách hàng (hotline/chat/help) | Có / Không | 42.6% muốn nhận thông báo qua tin nhắn; cần kênh hỗ trợ để xử lý ngoại lệ và giữ khách. |
 | Chi phí triển khai phù hợp với salon nhỏ/lẻ | Thấp / Trung bình / Cao | Nhiều salon nhỏ không đủ nguồn lực → giải pháp phải phù hợp chi phí để được áp dụng rộng. |
 ---
-## Thực tế trải nghiệm giải pháp
+## 2.3 Thực tế trải nghiệm giải pháp
 
 Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio và Fresha.
 
 Các review chính mà các ứng dụng trên thu được:
-- Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
+- Vio: Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
 - Fresha: Chưa có review.
 
 Về trải nghiệm:
