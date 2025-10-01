@@ -182,3 +182,9 @@ Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops):
 |-----------|---------------------------------|-----------------------------|----------------------------------------------------------------|-------------------------------------------|---------------------------------------------|
 | Vio       | 4                               | 4                           | Thấp                                                           | Có                                        | Có                                          |
 | Fresha    | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
+
+**Kết luận:**
+
+- Giải pháp hiện tại nhóm chọn có phần giúp khách hàng sử dụng dễ dàng, đồng thời tối đa được lượng thông tin mà salon muốn thu thập được từ khách hàng. Đồng thời giúp khách hàng tối ưu được thời gian đặt lịch, có cái nhìn chi tiết hơn về dịch vụ mà mình muốn đặt (thời gian còn trống, nhân viên mong muốn, chi phí, khả năng lấp thời gian trống).
+- Nhóm sẽ kết hợp giữa giao diện đơn giản, ít bước nhưng có đầy đủ các tính năng như: Linh hoạt khung giờ, cho phép chọn nhân viên, hỗ trợ khách hàng trự tiếp trên ứng dụng, minh bạch thông tin danh sách chờ, cho phép hỗ trợ đầy đủ cơ chế đặc cọc, hoàn cọc, nhắc lịch trên các kênh liên lạc ngoài ứng dụng, đồng bộ & hỗ trợ quản lý cho chủ salon.
+- Nhóm sẽ thiết kế ứng dụng đầy đủ chức năng, bao gồm cá nhân hóa trong đặt lịch của người dùng, cũng như dễ dàng quản lý được các lịch đã đặt trên ứng dụng.
