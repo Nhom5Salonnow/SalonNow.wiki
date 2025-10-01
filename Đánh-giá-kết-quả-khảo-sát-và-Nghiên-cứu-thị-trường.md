@@ -58,8 +58,8 @@ Theo khảo sát: “42,6% mọi người muốn nhận thông báo thông qua t
   - Cung cấp khuyến khích (giảm giá, quà tặng nhỏ) nhằm tăng số lượng phản hồi. 
 
 # **2.Nghiên cứu các giải pháp đã có**
-## 2.1. Xác định mục tiêu nghiên cứu
-Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:
+## 2.1. Mục tiêu nghiên cứu
+Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào
 
 * Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.
 
@@ -67,7 +67,9 @@ Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn th
 
 * Vấn đề 3: 77% muốn chọn nhân viên, 68.9% muốn tự nhập khung giờ cho thấy nhu cầu trong việc lựa chọn gói phục vụ theo yêu thích
 
-* Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh bạch; 58.6% từng bị hủy/thay đổi lịch.
+* Vấn đề 4: 58.6% từng bị hủy/thay đổi lịch.
+
+* Vấn đề 5: 90.2% thấy cần danh sách chờ, 80.3% muốn sự ưu tiên minh bạch.
 
 Để đánh giá khả năng giải quyết những vấn đề trên, nhóm tiến hành phân tích một số giải pháp hiện có trên thị trường. Kết quả được tổng hợp như sau:
 | Giải pháp | Điểm mạnh | Điểm yếu | Khoảng trống |
