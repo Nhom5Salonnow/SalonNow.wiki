@@ -1,6 +1,4 @@
-Welcome to the SalonNow wiki!
-
-# **1.Đánh giá kết quả khảo sát và nghiên cứu thị trường**
+# **1.Đánh giá kết quả khảo sát**
 ## 1.1. Hoàn thành khảo sát
 - **Thời gian kết thúc**: 12:00 24/09/2025  
 - **Số phản hồi thu thập được**: 61  
@@ -38,9 +36,9 @@ Theo khảo sát: 47.5% người tham gia khảo sát đặt lịch hẹn trư�
 
 ⇒ Insight:
 
-- Kết quả này khác với giả định ban đầu cho rằng khách hàng đặt lịch để tránh chờ đợi và sẽ gắn bó lâu dài với salon. Thực tế cho thấy, mặc dù khách hàng có đặt lịch, nhưng họ không trung thành tuyệt đối và dễ dàng chuyển sang nơi khác nếu lịch hẹn không đảm bảo. Điều này dẫn đến một điều chỉnh quan trọng: ứng dụng cần tập trung vào việc xây dựng hệ thống đặt lịch chuyên nghiệp, minh bạch và ổn định để hạn chế tối đa tình trạng hủy/hoãn, từ đó tạo dựng niềm tin và duy trì sự gắn bó của khách hàng.
+- Kết quả này khác với giả định ban đầu cho rằng đặt lịch là cách tốt và đảm bảo nhất để được phục vụ đúng giờ đúng nhu cầu mong muốn. Tuy nhiên thực tế cho thấy, mặc dù khách hàng có đặt lịch, nhưng lịch hẹn không hoàn toàn đảm bảo. Điều này dẫn đến một điều chỉnh quan trọng: ứng dụng cần tập trung vào việc xây dựng hệ thống đặt lịch chuyên nghiệp, minh bạch và ổn định cũng như xây dựng những chính sách, quy định để hạn chế tối đa tình trạng hủy/hoãn, từ đó tạo dựng niềm tin và duy trì sự gắn bó của khách hàng.
 
-- Đồng thời, một insight mới được rút ra là sự tin cậy trong việc giữ lịch hẹn chính là yếu tố quyết định lòng trung thành của khách hàng, quan trọng hơn cả yếu tố tiện lợi.
+- Đồng thời, khảo sát cho thấy lượng lớn người dùng mong muốn tìm kiếm thêm các salon khác nên việc mở rộng quy mô để hợp tác với nhiều đối tác nhất có thể là điều thực sự cần thiết.
 
 Theo khảo sát: “42,6% mọi người muốn nhận thông báo thông qua tin nhắn, 62,3% không muốn đặt cọc, 77% muốn chọn nhân viên phục vụ, 68,9% muốn tự nhập khung giờ đặt lịch, 93,4% cần chọn loại dịch vụ trước, 95,1% cần biết trước giá tiền,  mức độ cảm thấy cần thấy cần thiết khi áp dụng danh sách chờ từ trung bình trở lên chiếm 90,2%. Bên cạnh đó, nếu có nhiều người cùng chờ thì việc ưu tiên ngươi sớm hơn chiếm 80,3%. ”
 
