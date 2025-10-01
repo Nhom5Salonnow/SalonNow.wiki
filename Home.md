@@ -59,23 +59,6 @@ Mô tả: “42,6% mọi người muốn nhận thông báo thông qua tin nhắ
   - Đơn giản hóa câu hỏi khảo sát để tăng tỷ lệ tham gia. 
   - Cung cấp khuyến khích (giảm giá, quà tặng nhỏ) nhằm tăng số lượng phản hồi. 
 
----
-## Thực tế trải nghiệm giải pháp
-
-Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio và Fresha.
-
-Các review chính mà các ứng dụng trên thu được:
-- Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
-- Fresha: Chưa có review.
-
-Về trải nghiệm:
-
-- Vio:
-    - Giao diện đầy đủ thông tin, màu sắc trẻ trung, nổi bật phần voucher, thu hút giới trẻ.
-    - Cho phép đặt lịch trước rồi thu thập thông tin sau, có xác thực qua OTP để đảm bảo đúng người đặt.
-    - Có lựa chọn dành cho người dùng đặt lịch hoặc chủ cửa hàng, gói gọn toàn bộ nhu cầu trong app.
-    - Đặt lịch chỉ 3 bước rất thuận tiện, tuy nhiên không thể hiện đầy đủ thông tin cho khách hàng: Thời gian đặt, nhân viên phục vụ, cho phép đặt cọc đễ giữ chỗ.
-
 # **7.Nghiên cứu các giải pháp đã có**
 ## 7.1. Xác định mục tiêu nghiên cứu
 Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:
@@ -104,3 +87,19 @@ Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh 
 * (3) cho phép cá nhân hóa trải nghiệm đặt lịch theo nhu cầu riêng
 
 * (4) xử lý danh sách chờ công bằng, đồng thời giảm thiểu tình trạng hủy/hoãn thông qua cơ chế tin cậy
+---
+## Thực tế trải nghiệm giải pháp
+
+Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio và Fresha.
+
+Các review chính mà các ứng dụng trên thu được:
+- Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
+- Fresha: Chưa có review.
+
+Về trải nghiệm:
+
+- Vio:
+    - Giao diện đầy đủ thông tin, màu sắc trẻ trung, nổi bật phần voucher, thu hút giới trẻ.
+    - Cho phép đặt lịch trước rồi thu thập thông tin sau, có xác thực qua OTP để đảm bảo đúng người đặt.
+    - Có lựa chọn dành cho người dùng đặt lịch hoặc chủ cửa hàng, gói gọn toàn bộ nhu cầu trong app.
+    - Đặt lịch chỉ 3 bước rất thuận tiện, tuy nhiên không thể hiện đầy đủ thông tin cho khách hàng: Thời gian đặt, nhân viên phục vụ, cho phép đặt cọc đễ giữ chỗ.
