@@ -126,10 +126,10 @@ Về trải nghiệm:
     - Có lựa chọn dành cho người dùng đặt lịch hoặc chủ cửa hàng, gói gọn toàn bộ nhu cầu trong app.
     - Đặt lịch chỉ 3 bước rất thuận tiện, tuy nhiên không thể hiện đầy đủ thông tin cho khách hàng: Thời gian đặt, nhân viên phục vụ, cho phép đặt cọc đễ giữ chỗ.
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/185e75fd-2a6c-4e6d-93bf-3f689806518a" alt="v1" width="250"/>
-  <img src="https://github.com/user-attachments/assets/d458f0cf-0735-4f81-a7b2-37bca2a62512" alt="v2" width="250"/>
-  <img src="https://github.com/user-attachments/assets/334ea676-23fb-42a7-a161-a3a33b465ed2" alt="v3" width="250"/>
-  <img src="https://github.com/user-attachments/assets/55cd7d20-dc7f-4ea6-bc2f-66e84adbe724" alt="v4" width="250"/>
+  <img src="https://github.com/user-attachments/assets/185e75fd-2a6c-4e6d-93bf-3f689806518a" alt="v1" width="200"/>
+  <img src="https://github.com/user-attachments/assets/d458f0cf-0735-4f81-a7b2-37bca2a62512" alt="v2" width="200"/>
+  <img src="https://github.com/user-attachments/assets/334ea676-23fb-42a7-a161-a3a33b465ed2" alt="v3" width="200"/>
+  <img src="https://github.com/user-attachments/assets/55cd7d20-dc7f-4ea6-bc2f-66e84adbe724" alt="v4" width="200"/>
 </p>
 
 
