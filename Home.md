@@ -1,10 +1,10 @@
 Welcome to the SalonNow wiki!
 
-# **6.Đánh giá kết quả khảo sát và nghiên cứu thị trường**
-## 6.1. Hoàn thành khảo sát
-- **Thời gian kết thúc**: 12:00 – 24/09/2025  
+# **1.Đánh giá kết quả khảo sát và nghiên cứu thị trường**
+## 1.1. Hoàn thành khảo sát
+- **Thời gian kết thúc**: 12:00 24/09/2025  
 - **Số phản hồi thu thập được**: 61  
-## 6.2. Trực quan hóa dữ liệu bằng biểu đồ
+## 1.2. Kết quả khảo sát
 <img width="770" height="318" alt="image" src="https://github.com/user-attachments/assets/ac27dacb-3df8-4f33-b860-03fbdd842790" />
 <img width="779" height="321" alt="image" src="https://github.com/user-attachments/assets/a473aace-c54d-498a-8276-a27a823b9be9" />
 <img width="772" height="341" alt="image" src="https://github.com/user-attachments/assets/de7aa39b-ae4d-4c3f-a9db-e8c556bab311" />
@@ -24,17 +24,17 @@ Welcome to the SalonNow wiki!
 <img width="778" height="321" alt="image" src="https://github.com/user-attachments/assets/874ae6e3-0505-4fe3-9365-492661827f4d" />
 <img width="778" height="321" alt="image" src="https://github.com/user-attachments/assets/da8576ab-89e1-432d-8c76-db3262fb5fa8" />
 
-## 6.3.  Trích xuất insight và đánh giá các giả định ban đầu
+## 1.3.  Insight và đánh giá các giả định ban đầu
 
-Mô tả: 52.5% người tham gia khảo sát không đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này cảm thấy việc cần thiết đặt trước từ trung bình trở lên , chiếm 87,6%. Bên cạnh đó, 31.3% sử dụng ứng dụng di động để đặt được lựa chọn nhiều nhất giữa các phương thức. Mức độ quan tâm sử dụng ứng dụng đặt lịch đa phần từ mức trung bình trở lên, chiếm khoảng 75% (trong đó 37,5% thể hiện mức độ quan tâm cao (4–5 điểm), 37,5 % ở mức trung lập ), nhưng khoảng 21,9% chọn 1–2 hoặc Không, nghĩa là còn sự hoài nghi hoặc không quan tâm.
+Theo khảo sát: 52.5% người tham gia khảo sát không đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Tuy nhiên, những người này cảm thấy việc cần thiết đặt trước từ trung bình trở lên , chiếm 87,6%. Bên cạnh đó, 31.3% sử dụng ứng dụng di động để đặt được lựa chọn nhiều nhất giữa các phương thức. Mức độ quan tâm sử dụng ứng dụng đặt lịch đa phần từ mức trung bình trở lên, chiếm khoảng 75% (trong đó 37,5% thể hiện mức độ quan tâm cao (4–5 điểm), 37,5 % ở mức trung lập ), nhưng khoảng 21,9% chọn 1–2 hoặc Không, nghĩa là còn sự hoài nghi hoặc không quan tâm.
 
 ⇒ Insight:
 
-- Kết quả này khác với giả định ban đầu cho rằng phần lớn khách hàng đã có thói quen đặt lịch và sẵn sàng sử dụng ứng dụng. Như vậy, hành vi đặt lịch chưa thực sự phổ biến, song nhu cầu tiềm năng lại cao. Ứng dụng cần đóng vai trò khuyến khích và “giáo dục thị trường”, tạo động lực hình thành thói quen thông qua tính năng nhắc nhở, ưu đãi và trải nghiệm thuận tiện. Đây cũng là một insight mới mà nhóm chưa nghĩ đến trước khảo sát.
+- Việc gần phân nửa số người đặt lịch hẹn trước và 1 lượng lớn người cảm thấy cần đặt lịch cho ta thấy hành vi đặt lịch chưa thực sự phổ biến, song nhu cầu tiềm năng lại cao, chứng tỏ sự cần thiết và tìm năng rất lớn để phát triển ứng dụng đặt lịch cho salon, barber,... Kết quả này khớp với giả định ban đầu cho rằng nhiều khách hàng có mong muốn đặt lịch và sẵn sàng sử dụng ứng dụng. Như vậy, ứng dụng cần đóng vai trò khuyến khích và “giáo dục thị trường”, tạo động lực hình thành thói quen thông qua tính năng và trải nghiệm thuận tiện.
 
-- Ngoài ra, mọi người ưa thích việc sử dụng ứng dụng di động để đặt phù hợp với giả định ban đầu của nhóm. Tuy nhiên, sự mong muốn sử dụng ứng dụng đặt lịch nhưng không quá mạnh mẽ. Do vậy, ứng dụng cần bổ sung thêm các tính năng, khuyến mãi để tăng tính thuyết phục mọi người hơn. 
+- Ngoài ra, mọi người ưa thích việc sử dụng ứng dụng di động để đặt phù hợp với giả định ban đầu của nhóm. Tuy nhiên, sự mong muốn sử dụng ứng dụng đặt lịch nhưng không quá mạnh mẽ. Do vậy, ứng dụng cần bổ sung thêm các tính năng nổi bật tăng tính thuyết phục mọi người hơn. 
 
-Mô tả: 47.5% người tham gia khảo sát đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này thường vài tháng đặt một lần, khoảng 69%, và thường nhắn tin cho fanpage để đặt, hoặc sử dụng ứng dụng di động, lần lượt chiếm 34.5% và 31%. Dù đã đặt lịch nhưng việc bị hủy/ thay đổi lịch vẫn xảy ra và chiếm phần trăm cao - 58.6%. Khi không được đặt được lịch mong muốn, 55,2 % mọi người sẽ tìm salon khác phù hợp với lịch của mình hơn. 
+Theo khảo sát: 47.5% người tham gia khảo sát đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này thường vài tháng đặt một lần, khoảng 69%, và thường nhắn tin cho fanpage để đặt, hoặc sử dụng ứng dụng di động, lần lượt chiếm 34.5% và 31%. Dù đã đặt lịch nhưng việc bị hủy/ thay đổi lịch vẫn xảy ra và chiếm phần trăm cao - 58.6%. Khi không được đặt được lịch mong muốn, 55,2 % mọi người sẽ tìm salon khác phù hợp với lịch của mình hơn. 
 
 ⇒ Insight:
 
@@ -42,15 +42,15 @@ Mô tả: 47.5% người tham gia khảo sát đặt lịch hẹn trước khi s
 
 - Đồng thời, một insight mới được rút ra là sự tin cậy trong việc giữ lịch hẹn chính là yếu tố quyết định lòng trung thành của khách hàng, quan trọng hơn cả yếu tố tiện lợi.
 
-Mô tả: “42,6% mọi người muốn nhận thông báo thông qua tin nhắn, 62,3% không muốn đặt cọc, 77% muốn chọn nhân viên phục vụ, 68,9% muốn tự nhập khung giờ đặt lịch, 93,4% cần chọn loại dịch vụ trước, 95,1% cần biết trước giá tiền,  mức độ cảm thấy cần thấy cần thiết khi áp dụng danh sách chờ từ trung bình trở lên chiếm 90,2%. Bên cạnh đó, nếu có nhiều người cùng chờ thì việc ưu tiên ngươi sớm hơn chiếm 80,3%. ”
+Theo khảo sát: “42,6% mọi người muốn nhận thông báo thông qua tin nhắn, 62,3% không muốn đặt cọc, 77% muốn chọn nhân viên phục vụ, 68,9% muốn tự nhập khung giờ đặt lịch, 93,4% cần chọn loại dịch vụ trước, 95,1% cần biết trước giá tiền,  mức độ cảm thấy cần thấy cần thiết khi áp dụng danh sách chờ từ trung bình trở lên chiếm 90,2%. Bên cạnh đó, nếu có nhiều người cùng chờ thì việc ưu tiên ngươi sớm hơn chiếm 80,3%. ”
 
 ⇒ Insight:
 
 - Kết quả này khác với giả định ban đầu cho rằng khách hàng chỉ cần tính năng đặt lịch cơ bản. Thực tế cho thấy kỳ vọng của khách hàng cao hơn nhiều, với yêu cầu cá nhân hóa trải nghiệm (chọn nhân viên, dịch vụ, khung giờ) và tính minh bạch về giá cả. Điều này dẫn tới điều chỉnh quan trọng: ứng dụng cần được thiết kế như một nền tảng đặt lịch toàn diện, không chỉ giúp chọn dịch vụ mà còn đáp ứng nhu cầu kiểm soát và minh bạch thông tin của khách hàng.
 
-- Đồng thời, một insight mới được rút ra là yếu tố niềm tin nằm ở cơ chế danh sách chờ: khách hàng không chỉ muốn có danh sách chờ, mà còn yêu cầu sự công bằng, minh bạch trong cách ưu tiên. Đây là tính năng cốt lõi tạo ra sự khác biệt và giữ chân khách hàng, chứ không đơn thuần là tiện ích bổ sung.
+- Đồng thời, một insight mới được rút ra ở cơ chế danh sách chờ: khách hàng không chỉ muốn có danh sách chờ, mà còn yêu cầu sự công bằng, minh bạch trong cách ưu tiên. Đây là tính năng cốt lõi tạo ra sự khác biệt và giữ chân khách hàng.
 
-## 6.4. Tự đánh giá quy trình khảo sát
+## 1.4. Đánh giá quy trình khảo sát
 - **Mức độ đạt phản hồi**: Đạt khoảng ~60% so với số phản hồi kỳ vọng (mục tiêu: 80%).
 - **Hạn chế**:  
   - Khảo sát chủ yếu được chia sẻ trong nhóm quen biết, chưa được phân phối rộng rãi đến đúng đối tượng là khách hàng salon thực tế.
@@ -59,8 +59,8 @@ Mô tả: “42,6% mọi người muốn nhận thông báo thông qua tin nhắ
   - Đơn giản hóa câu hỏi khảo sát để tăng tỷ lệ tham gia. 
   - Cung cấp khuyến khích (giảm giá, quà tặng nhỏ) nhằm tăng số lượng phản hồi. 
 
-# **7.Nghiên cứu các giải pháp đã có**
-## 7.1. Xác định mục tiêu nghiên cứu
+# **2.Nghiên cứu các giải pháp đã có**
+## 2.1. Xác định mục tiêu nghiên cứu
 Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:
 
 * Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.
