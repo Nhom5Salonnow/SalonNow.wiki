@@ -114,15 +114,15 @@ Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
 | Kênh hỗ trợ khách hàng (hotline/chat/help) | Có / Không | 42.6% muốn nhận thông báo qua tin nhắn; cần kênh hỗ trợ để xử lý ngoại lệ và giữ khách. |
 | Chi phí triển khai phù hợp với salon nhỏ/lẻ | Thấp / Trung bình / Cao | Nhiều salon nhỏ không đủ nguồn lực → giải pháp phải phù hợp chi phí để được áp dụng rộng. |
 ---
-## 2.3 Thực tế trải nghiệm giải pháp
+## 2.3 Nghiên cứu thị trường
 
 Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio và Fresha.
 
-Các review chính mà các ứng dụng trên thu được:
+**Về phản hồi:**
 - Vio: Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
-- Fresha: Chưa có review.
+- Fresha: Chưa có review cụ thể.
 
-Về trải nghiệm:
+**Về trải nghiệm:**
 - Vio:
     - Giao diện đầy đủ thông tin, màu sắc trẻ trung, nổi bật phần voucher, thu hút giới trẻ.
     - Cho phép đặt lịch trước rồi thu thập thông tin sau, có xác thực qua OTP để đảm bảo đúng người đặt.
@@ -156,17 +156,7 @@ Về trải nghiệm:
   <img src="https://github.com/user-attachments/assets/7d25a263-a737-426d-b6b9-832d06822b80" alt="f2" width="200"/>
 </p>
 
-## Báo cáo nghiên cứu thị trường
-1. **Danh sách các giải pháp đã phân tích, kèm:**
-Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
-    - **Ảnh chụp minh chứng sử dụng.**
-    
-    Nhận xét chung từ nhóm về các ứng dụng đã có:
-    
-    - Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
-    - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Điểm trừ: không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
-
-2. **Bảng tổng hợp so sánh theo tiêu chí**.
+**Bảng tổng hợp so sánh**.
 
 | Tiêu chí                                                        | Vio                  | Fresha   |
 |-----------------------------------------------------------------|----------------------|----------|
@@ -180,14 +170,19 @@ Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm h
 | Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)               | Không                | Có       |
 | Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)     | Có                   | Không    |
 
-Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops):
+
 | Giải pháp | Dễ sử dụng — thao tác đặt nhanh | Tốc độ thao tác / phản hồi | Tạo được sự tin cậy (đánh giá nhân viên, minh bạch thông tin) | Kênh hỗ trợ khách hàng (hotline/chat/help) | Chi phí triển khai phù hợp với salon nhỏ/lẻ |
 |-----------|---------------------------------|-----------------------------|----------------------------------------------------------------|-------------------------------------------|---------------------------------------------|
 | Vio       | 4                               | 4                           | Thấp                                                           | Có                                        | Có                                          |
 | Fresha    | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
 
+**Nhận xét:**
+    - Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
+    - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Tuy nhiên, không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
+    - Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những insign từ khảo sát với những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
+
 **Kết luận:**
 
-- Giải pháp hiện tại nhóm chọn có phần giúp khách hàng sử dụng dễ dàng, đồng thời tối đa được lượng thông tin mà salon muốn thu thập được từ khách hàng. Đồng thời giúp khách hàng tối ưu được thời gian đặt lịch, có cái nhìn chi tiết hơn về dịch vụ mà mình muốn đặt (thời gian còn trống, nhân viên mong muốn, chi phí, khả năng lấp thời gian trống).
-- Nhóm sẽ kết hợp giữa giao diện đơn giản, ít bước nhưng có đầy đủ các tính năng như: Linh hoạt khung giờ, cho phép chọn nhân viên, hỗ trợ khách hàng trự tiếp trên ứng dụng, minh bạch thông tin danh sách chờ, cho phép hỗ trợ đầy đủ cơ chế đặc cọc, hoàn cọc, nhắc lịch trên các kênh liên lạc ngoài ứng dụng, đồng bộ & hỗ trợ quản lý cho chủ salon.
-- Nhóm sẽ thiết kế ứng dụng đầy đủ chức năng, bao gồm cá nhân hóa trong đặt lịch của người dùng, cũng như dễ dàng quản lý được các lịch đã đặt trên ứng dụng.
+- Giải pháp hiện tại nhóm chọn có phần giúp khách hàng sử dụng dễ dàng, tối đa được lượng thông tin mà salon muốn thu thập được từ khách hàng. Đồng thời giúp khách hàng tối ưu được thời gian đặt lịch, có cái nhìn chi tiết hơn về dịch vụ mà mình muốn đặt (thời gian còn trống, nhân viên mong muốn, chi phí, khả năng lấp thời gian trống).
+- Nhóm sẽ kết hợp giữa giao diện đơn giản, ít bước nhưng có đầy đủ các tính năng như: Linh hoạt khung giờ, cho phép chọn nhân viên, hỗ trợ khách hàng trự tiếp trên ứng dụng, minh bạch thông tin danh sách chờ, nhắc lịch trên các kênh liên lạc ngoài ứng dụng, đồng bộ & hỗ trợ quản lý cho chủ salon.
+- Bên cạnh việc hiện thực đầy đủ chức năng, thì còn cần phải gia tăng sự phổ biến của của các ứng dụng đặt lịch salon và xây dựng các chính sách nhằm nâng cao niềm tin của người dùng.
