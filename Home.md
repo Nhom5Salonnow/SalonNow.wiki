@@ -100,6 +100,7 @@ Bảng A — Nhóm Tính năng (Functional).
 | **Nhắc lịch đa kênh (app / SMS / Zalo / email)** | Có / Không | 52.5% chưa quen đặt lịch nhưng 87.6% trong số họ thấy cần thiết → nhắc lịch giúp hình thành thói quen. |
 | **Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)** | Có / Không | Minh bạch dịch vụ (mô tả + giá + thời lượng) đáp ứng 93.4%–95.1% yêu cầu. |
 | **Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)** | Thấp / Trung bình / Cao | Trùng lịch và quản lý kém là nguyên nhân dẫn đến hủy/nhầm lịch → cần đồng bộ cho vận hành. |
+---
 Bảng B — Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
 | Tiêu chí | Thang đo | Lý do |
 |----------|-----------|-------|
