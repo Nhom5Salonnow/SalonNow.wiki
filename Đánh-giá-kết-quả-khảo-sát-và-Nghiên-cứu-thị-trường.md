@@ -49,7 +49,7 @@ Theo khảo sát: “42,6% mọi người muốn nhận thông báo thông qua t
 - Đồng thời, một insight mới được rút ra ở cơ chế danh sách chờ: khách hàng không chỉ muốn có danh sách chờ, mà còn yêu cầu sự công bằng, minh bạch trong cách ưu tiên. Đây là tính năng cốt lõi tạo ra sự khác biệt và giữ chân khách hàng.
 
 ## 1.4. Đánh giá quy trình khảo sát
-- **Mức độ đạt phản hồi**: Đạt khoảng ~60% so với số phản hồi kỳ vọng (mục tiêu: 80%).
+- **Mức độ đạt phản hồi**: Đạt khoảng ~60% so với số mục tiêu kỳ vọng là 100 phản hồi.
 - **Hạn chế**:  
   - Khảo sát chủ yếu được chia sẻ trong nhóm quen biết, chưa được phân phối rộng rãi đến đúng đối tượng là khách hàng salon thực tế.
 - **Bài học rút ra**:  
