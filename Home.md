@@ -63,13 +63,13 @@ Mô tả: “42,6% mọi người muốn nhận thông báo thông qua tin nhắ
 ## 7.1. Xác định mục tiêu nghiên cứu
 Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn thận những nhu cầu của khách hàng và phân tích những giải pháp hiện có trên thị trường đã giải quyết như thế nào:
 
-Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.
+* Vấn đề 1: hiện tại nhiều khách chưa quen đặt lịch (52.5% không đặt), nhưng có nhu cầu tiềm năng cao.
 
-Vấn đề 2: 95.1% cần biết giá trước, 93.4% cần chọn loại dịch vụ chứng tỏ khách hàng cần minh bạch thông tin dịch vụ.
+* Vấn đề 2: 95.1% cần biết giá trước, 93.4% cần chọn loại dịch vụ chứng tỏ khách hàng cần minh bạch thông tin dịch vụ.
 
-Vấn đề 3: 77% muốn chọn nhân viên, 68.9% muốn tự nhập khung giờ cho thấy nhu cầu trong việc lựa chọn gói phục vụ theo yêu thích
+* Vấn đề 3: 77% muốn chọn nhân viên, 68.9% muốn tự nhập khung giờ cho thấy nhu cầu trong việc lựa chọn gói phục vụ theo yêu thích
 
-Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh bạch; 58.6% từng bị hủy/thay đổi lịch.
+* Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh bạch; 58.6% từng bị hủy/thay đổi lịch.
 
 Để đánh giá khả năng giải quyết những vấn đề trên, nhóm tiến hành phân tích một số giải pháp hiện có trên thị trường. Kết quả được tổng hợp như sau:
 | Giải pháp | Điểm mạnh | Điểm yếu | Khoảng trống |
@@ -87,6 +87,28 @@ Vấn đề 4: 90.2% thấy cần danh sách chờ, 80.3% muốn ưu tiên minh 
 * (3) cho phép cá nhân hóa trải nghiệm đặt lịch theo nhu cầu riêng
 
 * (4) xử lý danh sách chờ công bằng, đồng thời giảm thiểu tình trạng hủy/hoãn thông qua cơ chế tin cậy
+## 2.2. Xây dựng bộ tiêu chí đánh giá
+Bảng A — Nhóm Tính năng (Functional).
+| Tiêu chí | Thang đo | Lý do |
+| --- | --- | --- |
+| **Hiển thị giá trước khi đặt** | Có / Không | 95.1% người tham gia cần biết giá trước → minh bạch giá là yêu cầu cơ bản. |
+| **Chọn loại dịch vụ trước** | Có / Không | 93.4% cần chọn loại dịch vụ → phải có catalog dịch vụ rõ ràng trước khi đặt. |
+| **Cho phép chọn nhân viên** | Có / Không | 77% muốn chọn nhân viên → tính cá nhân hóa ảnh hưởng đến quyết định đặt. |
+| **Linh hoạt khung giờ (khách tự nhập / gợi ý)** | Thấp / Trung bình / Cao | 68.9% muốn tự nhập khung giờ → hệ thống cần hỗ trợ chọn giờ linh hoạt. |
+| **Danh sách chờ & quy tắc ưu tiên minh bạch** | Có / Không (hoặc Thấp/Trung/Cao) | 90.2% thấy cần danh sách chờ, 80.3% yêu cầu ưu tiên minh bạch → cơ chế công bằng là trọng tâm. |
+| **Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)** | Thấp / Trung bình / Cao | 58.6% từng bị hủy/thay đổi → cần cơ chế tạo tin cậy (đặt cọc/xác nhận/ưu đãi). |
+| **Nhắc lịch đa kênh (app / SMS / Zalo / email)** | Có / Không | 52.5% chưa quen đặt lịch nhưng 87.6% trong số họ thấy cần thiết → nhắc lịch giúp hình thành thói quen. |
+| **Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)** | Có / Không | Minh bạch dịch vụ (mô tả + giá + thời lượng) đáp ứng 93.4%–95.1% yêu cầu. |
+| **Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)** | Thấp / Trung bình / Cao | Trùng lịch và quản lý kém là nguyên nhân dẫn đến hủy/nhầm lịch → cần đồng bộ cho vận hành. |
+Bảng B — Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
+| Tiêu chí | Thang đo | Lý do |
+|----------|-----------|-------|
+| Dễ sử dụng — thao tác đặt nhanh | 1–5 (1 = rất khó → 5 = rất dễ) | 52.5% hiện không đặt trước → UX đơn giản là điều kiện cần để khuyến khích dùng app. |
+| Tốc độ thao tác / phản hồi | Nhanh / Vừa / Chậm | Người dùng ưu tiên thao tác nhanh; chậm = rào cản khiến họ quay sang gọi/fanpage. |
+| Giao diện tối ưu di động (mobile-first) | Có / Không | 31.3% đã chọn ứng dụng di động làm phương thức chính → mobile-first là bắt buộc. |
+| Tạo được sự tin cậy (đánh giá nhân viên, minh bạch thông tin) | Thấp / Trung bình / Cao | Insight: niềm tin quyết định lòng trung thành hơn tiện lợi → review/minh bạch rất quan trọng. |
+| Kênh hỗ trợ khách hàng (hotline/chat/help) | Có / Không | 42.6% muốn nhận thông báo qua tin nhắn; cần kênh hỗ trợ để xử lý ngoại lệ và giữ khách. |
+| Chi phí triển khai phù hợp với salon nhỏ/lẻ | Thấp / Trung bình / Cao | Nhiều salon nhỏ không đủ nguồn lực → giải pháp phải phù hợp chi phí để được áp dụng rộng. |
 ---
 ## Thực tế trải nghiệm giải pháp
 
