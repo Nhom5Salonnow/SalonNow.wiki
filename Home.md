@@ -153,4 +153,31 @@ Về trải nghiệm:
   <img src="https://github.com/user-attachments/assets/7d25a263-a737-426d-b6b9-832d06822b80" alt="f2" width="200"/>
 </p>
 
+## Báo cáo nghiên cứu thị trường
+1. **Danh sách các giải pháp đã phân tích, kèm:**
+Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
+    - **Ảnh chụp minh chứng sử dụng.**
+    
+    Nhận xét chung từ nhóm về các ứng dụng đã có:
+    
+    - Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
+    - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Điểm trừ: không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
 
+2. **Bảng tổng hợp so sánh theo tiêu chí**.
+| Tiêu chí                                                        | Vio                  | Fresha   |
+|-----------------------------------------------------------------|----------------------|----------|
+| Hiển thị giá trước khi đặt                                      | Có                   | Có       |
+| Chọn loại dịch vụ trước                                         | Có                   | Có       |
+| Cho phép chọn nhân viên                                         | Không                | Có       |
+| Linh hoạt khung giờ (khách tự nhập / gợi ý)                     | Không                | Có       |
+| Danh sách chờ & quy tắc ưu tiên minh bạch                       | Không                | Không    |
+| Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)                | Cho phép áp mã ưu đãi| Không    |
+| Nhắc lịch đa kênh (app / SMS / Zalo / email)                    | Không                | Không    |
+| Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)               | Không                | Có       |
+| Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)     | Có                   | Không    |
+
+Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops):
+| Giải pháp | Dễ sử dụng — thao tác đặt nhanh | Tốc độ thao tác / phản hồi | Tạo được sự tin cậy (đánh giá nhân viên, minh bạch thông tin) | Kênh hỗ trợ khách hàng (hotline/chat/help) | Chi phí triển khai phù hợp với salon nhỏ/lẻ |
+|-----------|---------------------------------|-----------------------------|----------------------------------------------------------------|-------------------------------------------|---------------------------------------------|
+| Vio       | 4                               | 4                           | Thấp                                                           | Có                                        | Có                                          |
+| Fresha    | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
