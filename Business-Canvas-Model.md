@@ -32,7 +32,7 @@
   <tr>
     <td></td>
     <td>Mạng xã hội, giới thiệu bạn bè, lan truyền giữa các salon.</td>
-    <td>Chi phí phát triển, marketing, vận hành.</td>
-    <td>Thu phí theo đối tác doanh nghiệp.</td>
+    <td>Chi phí phát triển, marketing(~5%), vận hành(~20%).</td>
+    <td>Thu phí theo đối tác doanh nghiệp (10 ~ 15%).</td>
   </tr>
 </table>
