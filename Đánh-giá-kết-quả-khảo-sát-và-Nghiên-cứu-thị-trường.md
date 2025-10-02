@@ -85,7 +85,7 @@ Dựa trên insight đã rút ra từ khảo sát, ta cần đánh giá cẩn th
 | **Ứng dụng đặt lịch có sẵn (spa/salon phổ biến)** | - Có sẵn nhiều tính năng chuẩn (dịch vụ, giá, chọn giờ).<br>- Tích hợp nhắc lịch, quản lý nhân viên.<br>- UX tốt hơn chat/gọi điện. | - Thiết kế chung, chưa tối ưu cho salon tóc.<br>- Khó áp dụng cho salon nhỏ.<br>- Chi phí có thể cao. | - Thiếu **tùy biến sâu** cho khách trẻ (UX, ưu đãi).<br>- Chưa có **danh sách chờ công bằng**.<br>- Giữ chân khách (giảm hủy/hoãn) còn hạn chế. |
 | **Ứng dụng tự phát triển nội bộ (salon lớn)** | - Toàn quyền tùy biến tính năng.<br>- Tích hợp sâu với hệ thống quản lý. | - Chỉ phù hợp salon lớn có nguồn lực.<br>- Khó nhân rộng, chi phí cao.<br>- UX có thể kém thân thiện. | - Không phù hợp **salon nhỏ/lẻ**.<br>- Khó phát triển thành ứng dụng phổ biến. |
 
-Đề tài của chúng em sẽ tập trung vào các hướng giải quyết tối ưu nhất các vấn đề mà giải pháp hiện có trên thị trường chưa đáp ứng được thông qua ứng dụng sẽ thực hiện đầy đủ về mặt:
+Đề tài của  sẽ tập trung vào các hướng giải quyết tối ưu nhất các vấn đề mà giải pháp hiện có trên thị trường chưa đáp ứng được thông qua ứng dụng sẽ thực hiện đầy đủ về mặt:
 * (1) trở nên phổ biến để khuyến khích khách hàng hình thành thói quen đặt trước
 
 * (2) đảm bảo tính minh bạch về dịch vụ và giá cả
