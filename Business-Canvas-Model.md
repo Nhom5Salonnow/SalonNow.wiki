@@ -21,7 +21,7 @@
     <td></td>
     <td>Tính năng độc đáo<br>Hợp tác uy tín<br>Chi phí thấp</td>
     <td>Khách hàng có nhu cầu làm tóc, spa, nail, …<br>Salon, barber, …</td>
-    <td>Số lượng đối tác hợp tác.<br>Số lượt đặt lịch.<br>Tỷ lệ giữ chân khách hàng.</td>
+    <td>Số lượng đối tác hợp tác(~50 salon).<br>Số lượt đặt lịch(1000 lượt/tháng/salon).<br>Tỷ lệ giữ chân khách hàng(>70%).</td>
   </tr>
   <tr>
     <th>3. BUSINESS MODEL</th>
