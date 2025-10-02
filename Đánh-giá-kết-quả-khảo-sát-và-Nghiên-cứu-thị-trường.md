@@ -28,7 +28,7 @@ Theo khảo sát: 52.5% người tham gia khảo sát không đặt lịch hẹn
 
 ⇒ Insight:
 
-- Việc gần phân nửa số người đặt lịch hẹn trước và 1 lượng lớn người cảm thấy cần đặt lịch cho ta thấy hành vi đặt lịch chưa thực sự phổ biến, song nhu cầu tiềm năng lại cao, chứng tỏ sự cần thiết và tìm năng rất lớn để phát triển ứng dụng đặt lịch cho salon, barber,... Kết quả này khớp với giả định ban đầu cho rằng nhiều khách hàng có mong muốn đặt lịch và sẵn sàng sử dụng ứng dụng. Như vậy, ứng dụng cần đóng vai trò khuyến khích và “giáo dục thị trường”, tạo động lực hình thành thói quen thông qua tính năng và trải nghiệm thuận tiện.
+- Việc gần phân nửa số người đặt lịch hẹn trước và 1 lượng lớn người cảm thấy cần đặt lịch cho ta thấy hành vi đặt lịch chưa thực sự phổ biến, song nhu cầu tiềm năng lại cao, chứng tỏ sự cần thiết và tiềm năng rất lớn để phát triển ứng dụng đặt lịch cho salon, barber,... Kết quả này khớp với giả định ban đầu cho rằng nhiều khách hàng có mong muốn đặt lịch và sẵn sàng sử dụng ứng dụng. Như vậy, ứng dụng cần đóng vai trò khuyến khích và “giáo dục thị trường”, tạo động lực hình thành thói quen thông qua tính năng và trải nghiệm thuận tiện.
 
 - Ngoài ra, mọi người ưa thích việc sử dụng ứng dụng di động để đặt phù hợp với giả định ban đầu của nhóm. Tuy nhiên, sự mong muốn sử dụng ứng dụng đặt lịch nhưng không quá mạnh mẽ. Do vậy, ứng dụng cần bổ sung thêm các tính năng nổi bật tăng tính thuyết phục mọi người hơn. 
 
