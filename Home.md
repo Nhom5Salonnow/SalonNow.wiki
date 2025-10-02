@@ -9,7 +9,7 @@ Giúp khách hàng **chủ động chọn lịch hẹn mọi lúc, mọi nơi**,
 
 ##  Nội dung trong Wiki
 -  Giới thiệu về Business Canvas Model
--  
+-  Đánh giá kết quả khảo sát và Nghiên cứu thị trường
 
 ---
 
