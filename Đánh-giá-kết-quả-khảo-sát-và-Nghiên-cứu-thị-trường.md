@@ -34,7 +34,7 @@ Theo khảo sát: 52.5% người tham gia khảo sát không đặt lịch hẹn
 
 - Ngoài ra, mọi người ưa thích việc sử dụng ứng dụng di động để đặt phù hợp với giả định ban đầu của nhóm. Tuy nhiên, sự mong muốn sử dụng ứng dụng đặt lịch nhưng không quá mạnh mẽ. Do vậy, ứng dụng cần bổ sung thêm các tính năng nổi bật tăng tính thuyết phục mọi người hơn. 
 
-### Thói quen tiếp cận dịch vụ chăm sóc 
+### Thói quen tiếp cận dịch vụ chăm sóc và sự đảm bảo đúng thời gian đặt trước
 
 Theo khảo sát: 47.5% người tham gia khảo sát đặt lịch hẹn trước khi sử dụng dịch vụ chăm sóc tóc. Những người này thường vài tháng đặt một lần, khoảng 69%, và thường nhắn tin cho fanpage để đặt, hoặc sử dụng ứng dụng di động, lần lượt chiếm 34.5% và 31%. Dù đã đặt lịch nhưng việc bị hủy/ thay đổi lịch vẫn xảy ra và chiếm phần trăm cao - 58.6%. Khi không được đặt được lịch mong muốn, 55,2 % mọi người sẽ tìm salon khác phù hợp với lịch của mình hơn. 
 
@@ -44,7 +44,7 @@ Theo khảo sát: 47.5% người tham gia khảo sát đặt lịch hẹn trư�
 
 - Đồng thời, khảo sát cho thấy lượng lớn người dùng mong muốn tìm kiếm thêm các salon khác nên việc mở rộng quy mô để hợp tác với nhiều đối tác nhất có thể là điều thực sự cần thiết.
 
-### Các mong muốn khác của người dùng
+### Các chức năng mà người dùng mong muốn
 
 Theo khảo sát: “42,6% mọi người muốn nhận thông báo thông qua tin nhắn, 62,3% không muốn đặt cọc, 77% muốn chọn nhân viên phục vụ, 68,9% muốn tự nhập khung giờ đặt lịch, 93,4% cần chọn loại dịch vụ trước, 95,1% cần biết trước giá tiền,  mức độ cảm thấy cần thấy cần thiết khi áp dụng danh sách chờ từ trung bình trở lên chiếm 90,2%. Bên cạnh đó, nếu có nhiều người cùng chờ thì việc ưu tiên ngươi sớm hơn chiếm 80,3%. ”
 
