@@ -8,11 +8,8 @@ Giúp khách hàng **chủ động chọn lịch hẹn mọi lúc, mọi nơi**,
 ---
 
 ##  Nội dung trong Wiki
--  Giới thiệu & tầm nhìn của SalonNow  
--  Hướng dẫn sử dụng cho khách hàng và chủ salon  
--  Các tính năng nổi bật & lợi ích thực tế  
--  Mô hình kinh doanh và kế hoạch phát triển  
--  Thông tin hợp tác và liên hệ  
+-  Giới thiệu về Business Canvas Model
+-  
 
 ---
 
