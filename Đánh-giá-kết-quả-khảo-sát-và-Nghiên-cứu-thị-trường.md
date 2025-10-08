@@ -183,6 +183,32 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
   <img width="200"  alt="b7" src="https://github.com/user-attachments/assets/753c4aaf-af41-4ff1-b9f7-62af1cc4ffea" />
 </p>
 
+-Salonkee:
+ - Giao diện hiện đại, mượt mà.
+ - Đặt lịch qua 3 bước, không có tùy chọn nhân viên.
+ - Có thể tìm kiếm các salon gần nhất.
+
+<p align="center">
+<img width="200" alt="hl1" src="https://github.com/user-attachments/assets/4e08801c-6b10-4a41-beee-51595eed2bdc" />
+<img width="200" alt="hl2" src="https://github.com/user-attachments/assets/88b54cf5-4493-40fa-b716-6b656a834140" />
+
+</p>
+
+-Style Lounge:
+ - Giao diện tối giản, thiết kế hiện đại.
+ - Cung cấp nhiều lựa chọn tìm kiếm: Theo dịch vụ, cửa hàng gần nhất, cửa hàng nổi bật.
+ - Đặt lịch nhanh chóng với 3 bước, tối ưu thông tin khi lựa chọn thanh toán.
+ - Thông tin cửa hàng rõ ràng, đảm bảo người dùng thấy được đầy đủ thông tin cửa hàng.
+  - Có phần đánh giá cửa hàng.
+
+<p align="center">
+<img width="200" alt="s1" src="https://github.com/user-attachments/assets/231c9905-ecc5-4cae-bbe9-04be18c56bee" />
+<img width="200" alt="s2" src="https://github.com/user-attachments/assets/ba61e91f-5c6a-436e-8bd0-a6b2163ae707" />
+<img width="200" alt="s3" src="https://github.com/user-attachments/assets/2c390415-d2d5-4e13-bacb-3c2383759c17" />
+<img width="200" alt="s4" src="https://github.com/user-attachments/assets/8f095ecf-96e9-4b0b-9bf3-e21b7d0ad872" />
+<img width="200" alt="s5" src="https://github.com/user-attachments/assets/cdbbe7bf-fa49-443b-b663-c3f6b6bfea19" />
+
+</p>
 
 
 **Bảng tổng hợp so sánh**.
