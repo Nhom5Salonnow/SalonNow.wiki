@@ -122,11 +122,14 @@ Nhóm Trải nghiệm người dùng & Vận hành (UX & Ops).
 ---
 ## 2.3 Nghiên cứu thị trường
 
-Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio và Fresha.
+Nhóm thực hiện sử dụng thử đối với các ứng dụng tương tự bao gồm: Vio, Fresha, Belliata, Salonkee và Style Lounge.
 
 **Về phản hồi:**
 - Vio: Người dùng hài lòng về tính năng đặt lịch và tính năng nhắc nhở, mượt mà.
 - Fresha: Chưa có review cụ thể.
+- Belliata: Chưa có review cụ thể.
+- Salonkee: Chưa có review cụ thể.
+- Style Lounge: Chưa có review cụ thể.
 
 **Về trải nghiệm:**
 - Vio:
@@ -161,6 +164,26 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
   <img src="https://github.com/user-attachments/assets/1c7f918b-bdcc-48d1-beaf-83614022fad9" alt="f1" width="200"/>
   <img src="https://github.com/user-attachments/assets/7d25a263-a737-426d-b6b9-832d06822b80" alt="f2" width="200"/>
 </p>
+
+- Belliata
+    - Giao diện tối thiểu, không có phần đề xuất.
+    - Tìm kiếm cửa hàng thông qua thanh tìm kiếm, search engine chậm.
+    - Đặt lịch đơn giản chỉ với 2 bước, có lựa chọn dịch vụ, nhân viên, thời gian.
+    - Có phần review cho từng salon.
+    - Có bản đồ để cho biết vị trí salon.
+<p align="center">
+  <img width="200"  alt="b1" src="https://github.com/user-attachments/assets/1d31ce40-195c-4de8-a274-eb3abf8053cd" />
+  <img width="200"  alt="b2" src="https://github.com/user-attachments/assets/63e7dad9-aec7-4c0c-b4f6-299c902c4640" />
+  <img width="200"  alt="b3" src="https://github.com/user-attachments/assets/5f6e8a8b-5233-45ae-bc46-09d66fd51b2c" />
+  <img width="200"  alt="b4" src="https://github.com/user-attachments/assets/fae71628-c486-4432-bdaf-4ae099485719" />
+</p>
+<p align="center">
+  <img width="200"  alt="b5" src="https://github.com/user-attachments/assets/2c3cac07-9d94-42f8-895e-d2f958966605" />
+  <img width="200"  alt="b6" src="https://github.com/user-attachments/assets/af031d51-b076-4215-9613-bf9946ef08d8" />
+  <img width="200"  alt="b7" src="https://github.com/user-attachments/assets/753c4aaf-af41-4ff1-b9f7-62af1cc4ffea" />
+</p>
+
+
 
 **Bảng tổng hợp so sánh**.
 
