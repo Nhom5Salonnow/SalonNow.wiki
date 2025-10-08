@@ -187,6 +187,7 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
  - Giao diện hiện đại, mượt mà.
  - Đặt lịch qua 3 bước, không có tùy chọn nhân viên.
  - Có thể tìm kiếm các salon gần nhất.
+ - Không có phần đánh giá cửa hàng.
 
 <p align="center">
 <img width="200" alt="hl1" src="https://github.com/user-attachments/assets/4e08801c-6b10-4a41-beee-51595eed2bdc" />
@@ -228,13 +229,19 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 
 | Giải pháp | Dễ sử dụng — thao tác đặt nhanh | Tốc độ thao tác / phản hồi | Tạo được sự tin cậy (đánh giá nhân viên, minh bạch thông tin) | Kênh hỗ trợ khách hàng (hotline/chat/help) | Chi phí triển khai phù hợp với salon nhỏ/lẻ |
 |-----------|---------------------------------|-----------------------------|----------------------------------------------------------------|-------------------------------------------|---------------------------------------------|
-| Vio       | 4                               | 4                           | Thấp                                                           | Có                                        | Có                                          |
-| Fresha    | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
+| Vio         | 4                               | 4                           | Thấp                                                           | Có                                        | Có                                          |
+| Fresha      | 5                               | 4                           | Cao                                                            | Không                                     | Có                                          |
+| Belliata    | 4                               | 4                           | Thấp                                                           | Không   | Có                                          |
+| Style Lounge| 5                               | 4                           | Cao                                                            | Không                                     | Có      
+| Salonkee    | 4                               | 4                           | Thấp                                                           | Không   | Có                                          |
 
 **Nhận xét:**
 
 - Vio: có tính năng đặt lịch, giao diện cơ bản, vẫn còn khựng khi load sang trang khác, không có phần đánh giá và chọn nhân viên, không có thông tin của hàng đầy đủ, có xác nhận OTP qua SMS hoặc Zalo. Có mục voucher nhưng không áp dụng được.
 - Fresha: Có đầy đủ các chức năng: chọn lịch, chọn nhân viên, nhiều spa để lựa chọn, có phần đánh giá từ khách hàng trong app, UI đẹp và mượt mà. Tuy nhiên, không có ở Việt Nam, lỗi không hiện kết quả sau khi đặt app. Có tiện ích xem các salon đã truy cập gần nhất.
+- Belliata: Đầy đủ các chức năng nhưng chậm, đặt biệt là chức năng tìm kiếm.
+- Salonkee: Giao diện hiện đại, thu hút người dùng, mượt mà nhưng thiếu các tính năng tối ưu hóa thông tin đặt lịch, nhưng không có đánh giá khiến nó thiếu minh bạch
+- Style Lounge: Nhiều chức ăng, giao diện tối giản, tối ưu hóa cho cả tìm kiếm, đặt lịch dễ dàng. Chức năng gợi ý hoạt động kém hiệu quả.
 - Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những insign từ khảo sát với những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
 
 **Kết luận:**
