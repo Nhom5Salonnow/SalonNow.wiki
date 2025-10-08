@@ -213,17 +213,17 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 
 **Bảng tổng hợp so sánh**.
 
-| Tiêu chí                                                        | Vio                  | Fresha   |
-|-----------------------------------------------------------------|----------------------|----------|
-| Hiển thị giá trước khi đặt                                      | Có                   | Có       |
-| Chọn loại dịch vụ trước                                         | Có                   | Có       |
-| Cho phép chọn nhân viên                                         | Không                | Có       |
-| Linh hoạt khung giờ (khách tự nhập / gợi ý)                     | Không                | Có       |
-| Danh sách chờ & quy tắc ưu tiên minh bạch                       | Không                | Không    |
-| Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)                | Cho phép áp mã ưu đãi| Không    |
-| Nhắc lịch đa kênh (app / SMS / Zalo / email)                    | Không                | Không    |
-| Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)               | Không                | Có       |
-| Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)     | Có                   | Không    |
+| Tiêu chí                                                        | Vio                  | Fresha   |Belliata   |Salonkee   |Style Lounge|
+|-----------------------------------------------------------------|----------------------|----------|-----------|-----------|------------|
+| Hiển thị giá trước khi đặt                                      | Có                   | Có       | Không     |Có         |Không       |
+| Chọn loại dịch vụ trước                                         | Có                   | Có       | Không     |Không      |Có          |
+| Cho phép chọn nhân viên                                         | Không                | Có       | Có        |Có         |Có          |
+| Linh hoạt khung giờ (khách tự nhập / gợi ý)                     | Không                | Có       | Không     |Có         |Có          |
+| Danh sách chờ & quy tắc ưu tiên minh bạch                       | Không                | Không    | Không     |Không      |Không       |
+| Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)                | Cho phép áp mã ưu đãi| Không    |Cho phép áp mã ưu đãi|Không | Không |
+| Nhắc lịch đa kênh (app / SMS / Zalo / email)                    | Không                | Không    |Có         |Có         |Có          |
+| Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)               | Không                | Có       |Không      |Không      |Không       |
+| Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)     | Có                   | Không    |Không      |Không      |Không       |
 
 
 | Giải pháp | Dễ sử dụng — thao tác đặt nhanh | Tốc độ thao tác / phản hồi | Tạo được sự tin cậy (đánh giá nhân viên, minh bạch thông tin) | Kênh hỗ trợ khách hàng (hotline/chat/help) | Chi phí triển khai phù hợp với salon nhỏ/lẻ |
