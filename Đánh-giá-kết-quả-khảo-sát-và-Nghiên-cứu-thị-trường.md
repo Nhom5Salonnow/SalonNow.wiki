@@ -220,7 +220,7 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 | Cho phép chọn nhân viên                                         | Không                | Có       | Có        |Có         |Có          |
 | Linh hoạt khung giờ (khách tự nhập / gợi ý)                     | Không                | Có       | Không     |Có         |Có          |
 | Danh sách chờ & quy tắc ưu tiên minh bạch                       | Không                | Không    | Không     |Không      |Không       |
-| Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)                | Cho phép áp mã ưu đãi| Không    |Cho phép áp mã ưu đãi|Không | Không |
+| Cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi, xác nhận)                | Cho phép áp mã ưu đãi| Không    |Không      |Không      | Không      |
 | Nhắc lịch đa kênh (app / SMS / Zalo / email)                    | Không                | Không    |Có         |Có         |Có          |
 | Quản lý danh mục dịch vụ (mô tả, thời lượng, giá)               | Không                | Có       |Không      |Không      |Không       |
 | Đồng bộ dữ liệu cho quản lý salon (lịch nhân viên, báo cáo)     | Có                   | Không    |Không      |Không      |Không       |
