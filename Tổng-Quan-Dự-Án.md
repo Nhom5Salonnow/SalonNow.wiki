@@ -109,11 +109,11 @@ Hệ thống danh sách chờ độc quyền của chúng tôi tự động:
 
 ## 👥 Cơ Cấu Đội Ngũ
 
-### Đội Ngũ Cốt Lõi (3-5 thành viên)
-- **Product Owner:** Quản lý yêu cầu & backlog
-- **UI/UX Designer:** Thiết kế & prototype
-- **Full-stack Developer:** Phát triển frontend & backend
-- **QA Engineer:** Đảm bảo chất lượng & kiểm thử
+### Đội Ngũ Cốt Lõi (4 thành viên)
+- [**Võ Lý Đắc Duy**](https://github.com/hieuvovan0103)
+- **Phan Thảo Vy** 
+- **Võ Văn Hiếu** 
+- **Đỗ Trường Khoa** 
 
 ### Nguồn Lực Mở Rộng
 - Đối tác salon cho kiểm thử beta
