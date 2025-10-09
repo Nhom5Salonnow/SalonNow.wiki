@@ -110,15 +110,14 @@ Hệ thống danh sách chờ độc quyền của chúng tôi tự động:
 ## 👥 Cơ Cấu Đội Ngũ
 
 ### Đội Ngũ Cốt Lõi (4 thành viên)
-- [**Võ Lý Đắc Duy**](https://github.com/hieuvovan0103)
-- **Phan Thảo Vy** 
-- **Võ Văn Hiếu** 
-- **Đỗ Trường Khoa** 
+- [**Võ Lý Đắc Duy**](https://github.com/Duy942003)
+- [**Phan Thảo Vy**](https://github.com/vyvy31082004)
+- [**Võ Văn Hiếu**](https://github.com/hieuvovan0103)
+- [**Đỗ Trường Khoa**](https://github.com/salamander53)
 
 ### Nguồn Lực Mở Rộng
 - Đối tác salon cho kiểm thử beta
 - Người dùng đầu tiên cho thu thập phản hồi
-- Cố vấn ngành cho insights thị trường
 
 ## 🌟 Giá Trị Khác Biệt
 
