@@ -1,3 +1,4 @@
+# MVP Features – Description, User Value, and Justification
 <table>
   <thead>
     <tr>
@@ -52,5 +53,6 @@
     </tr>
   </tbody>
 </table>
+# Impact–Effort Matrix
 <img width="1920" height="1080" alt="Editorial Markup ImpactEffort Matrix Brainstorm (1)" src="https://github.com/user-attachments/assets/02072f17-86bc-4004-91dc-dbc637d0ac28" />
 
