@@ -16,22 +16,16 @@
       <td>Cần thiết để quản lý người dùng và dữ liệu; là nền tảng cho mọi hoạt động khác của ứng dụng.</td>
     </tr>
     <tr>
-      <td><b>Đặt lịch hẹn</b></td>
-      <td>Người dùng chọn thời gian, dịch vụ, nhân viên, xem giá trước khi xác nhận đặt lịch.</td>
-      <td>Giúp người dùng chủ động thời gian, dễ dàng so sánh, an tâm khi chọn dịch vụ.</td>
-      <td>Là chức năng cốt lõi chứng minh khả năng đáp ứng nhu cầu đặt lịch salon; tiêu chí xác thực thành công của MVP.</td>
+      <td><b>Quản lý lịch hẹn (Đặt, Thay đổi & Hủy lịch)</b></td>
+      <td>Người dùng có thể đặt lịch mới, thay đổi hoặc hủy lịch hẹn đã đặt. Mỗi lịch bao gồm thông tin dịch vụ, thời gian, nhân viên và giá. Hệ thống cập nhật và đồng bộ lịch theo thời gian thực giữa khách hàng và salon.</td>
+      <td>Giúp người dùng chủ động thời gian, linh hoạt thay đổi khi có việc đột xuất, dễ dàng so sánh, an tâm khi chọn dịch vụ.</td>
+      <td>Là chức năng cốt lõi nhất của ứng dụng, trực tiếp giải quyết vấn đề đặt lịch và điều chỉnh linh hoạt – yếu tố then chốt xác thực giá trị và tính khả thi của MVP.</td>
     </tr>
  <tr>
       <td><b>Smart Waitlist — Xếp hàng ảo & Tự động nhận chỗ sớm</b></td>
       <td>Khách hàng có thể vào danh sách chờ khi khung giờ mong muốn đã đầy. Khi có khách hủy hoặc salon mở thêm slot, hệ thống gửi thông báo hoặc tự động đặt chỗ cho người ở đầu danh sách (Auto-accept). Salon có thể chấp nhận nhanh người trong danh sách chờ qua dashboard.</td>
       <td>Giúp khách hàng có cơ hội được phục vụ sớm mà không cần kiểm tra thủ công; tăng khả năng đặt thành công. Đồng thời giúp salon tối ưu công suất và giảm lỗ do slot trống.</td>
       <td>Là tính năng cốt lõi mở rộng của hệ thống đặt lịch, trực tiếp giải quyết bài toán tối ưu hóa công suất salon và tỷ lệ chuyển đổi đặt lịch, đồng thời tạo trải nghiệm chủ động cho người dùng.</td>
-    </tr>
-    <tr>
-      <td><b>Thay đổi / Hủy lịch hẹn</b></td>
-      <td>Khách hàng có thể thay đổi hoặc hủy lịch hẹn (thời gian, dịch vụ, nhân viên).</td>
-      <td>Giúp tránh phiền phức cho khách hàng và salon khi có sự điều chỉnh; tăng tính linh hoạt.</td>
-      <td>Tăng trải nghiệm người dùng, thân thiện và phù hợp với hành vi thực tế; giúp giữ chân khách hàng.</td>
     </tr>
     <tr>
       <td><b>Thông báo & Nhắc nhở lịch hẹn</b></td>
