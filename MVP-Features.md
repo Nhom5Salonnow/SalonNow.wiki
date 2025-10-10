@@ -44,6 +44,12 @@
       <td>Giúp người dùng dễ dàng so sánh, lựa chọn dịch vụ và nhân viên phù hợp.</td>
       <td>Là bước khởi đầu cho hành trình đặt lịch; đảm bảo thông tin minh bạch, tăng khả năng ra quyết định.</td>
     </tr>
+<tr>
+      <td><b>Đánh giá của khách hàng</b></td>
+      <td>Sau khi hoàn tất dịch vụ, khách hàng có thể chấm điểm (1–5 sao) và để lại nhận xét về chất lượng dịch vụ, nhân viên hoặc salon. Các đánh giá được hiển thị công khai trên trang salon.</td>
+      <td>Tăng tính minh bạch và độ tin cậy, giúp khách hàng khác đưa ra quyết định dễ dàng hơn. Đồng thời khuyến khích salon nâng cao chất lượng dịch vụ.</td>
+      <td>Là tính năng quan trọng trong giai đoạn mở rộng (Post-MVP), giúp củng cố niềm tin và tạo hệ sinh thái phản hồi hai chiều giữa khách hàng và salon.</td>
+    </tr>
   </tbody>
 </table>
 
