@@ -10,8 +10,8 @@
   </thead>
   <tbody>
     <tr>
-      <td><b>Đăng ký / Đăng nhập/ Đăng xuất</b></td>
-      <td>Cho phép khách hàng tạo tài khoản, đăng nhập và đăng xuất bằng Gmail hoặc số điện thoại, đồng thời lưu trữ thông tin cá nhân và lịch sử đặt lịch.</td>
+      <td><b>Đăng ký / Đăng nhập</b></td>
+      <td>Cho phép khách hàng tạo tài khoản, đăng nhập bằng Gmail hoặc số điện thoại, đồng thời lưu trữ thông tin cá nhân và lịch sử đặt lịch.</td>
       <td>Giúp cá nhân hóa trải nghiệm người dùng, lưu trữ lịch sử đặt lịch hẹn, đảm bảo an toàn khi truy cập.</td>
       <td>Cần thiết để quản lý người dùng và dữ liệu; là nền tảng cho mọi hoạt động khác của ứng dụng.</td>
     </tr>
