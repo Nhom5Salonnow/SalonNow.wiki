@@ -178,33 +178,6 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 - Style Lounge: Nhiều chức ăng, giao diện tối giản, tối ưu hóa cho cả tìm kiếm, đặt lịch dễ dàng. Chức năng gợi ý hoạt động kém hiệu quả.
 
 
-<style>
-    table {
-        width: 100%;
-        border-collapse: collapse;
-        margin: 20px 0;
-        font-family: Arial, sans-serif;
-    }
-    th, td {
-        border: 1px solid #ddd;
-        padding: 10px;
-        text-align: left;
-        vertical-align: top;
-    }
-    th {
-        background-color: #f2f2f2;
-        font-weight: bold;
-    }
-    ul {
-        margin: 0;
-        padding-left: 20px;
-        list-style-type: disc;
-    }
-    .gap-column {
-        background-color: #ffeaea; /* Màu nền nhẹ cho cột Gaps dễ nhận biết */
-    }
-</style>
-
 ## Bảng So Sánh Điểm Mạnh, Điểm Yếu và Khoảng Trống của Các Ứng Dụng Tương Tự
 
 <table>
