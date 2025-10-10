@@ -20,6 +20,12 @@
       <td>Giúp người dùng chủ động thời gian, dễ dàng so sánh, an tâm khi chọn dịch vụ.</td>
       <td>Là chức năng cốt lõi chứng minh khả năng đáp ứng nhu cầu đặt lịch salon; tiêu chí xác thực thành công của MVP.</td>
     </tr>
+ <tr>
+      <td><b>Smart Waitlist — Xếp hàng ảo & Tự động nhận chỗ sớm</b></td>
+      <td>Khách hàng có thể vào danh sách chờ khi khung giờ mong muốn đã đầy. Khi có khách hủy hoặc salon mở thêm slot, hệ thống gửi thông báo hoặc tự động đặt chỗ cho người ở đầu danh sách (Auto-accept). Salon có thể chấp nhận nhanh người trong danh sách chờ qua dashboard.</td>
+      <td>Giúp khách hàng có cơ hội được phục vụ sớm mà không cần kiểm tra thủ công; tăng khả năng đặt thành công. Đồng thời giúp salon tối ưu công suất và giảm lỗ do slot trống.</td>
+      <td>Là tính năng cốt lõi mở rộng của hệ thống đặt lịch, trực tiếp giải quyết bài toán tối ưu hóa công suất salon và tỷ lệ chuyển đổi đặt lịch, đồng thời tạo trải nghiệm chủ động cho người dùng.</td>
+    </tr>
     <tr>
       <td><b>Thay đổi / Hủy lịch hẹn</b></td>
       <td>Khách hàng có thể thay đổi hoặc hủy lịch hẹn (thời gian, dịch vụ, nhân viên).</td>
