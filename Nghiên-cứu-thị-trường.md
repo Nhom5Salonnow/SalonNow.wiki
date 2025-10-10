@@ -294,9 +294,9 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
       <td>
         <ul>
           <li>Giao diện <strong>tối giản, hiện đại</strong>.</li>
-          <li>Nhiều lựa chọn **tìm kiếm ** (dịch vụ, gần nhất, nổi bật).</li>
+          <li>Nhiều lựa chọn tìm kiếm  (dịch vụ, gần nhất, nổi bật).</li>
           <li>Có <strong>đánh giá</strong> (tạo sự tin cậy cao).</li>
-          <li>**Dễ sử dụng** (điểm 5/5) và có nhắc lịch đa kênh.</li>
+          <li>Dễ sử dụng (điểm 5/5) và có nhắc lịch đa kênh.</li>
         </ul>
       </td>
       <td>
