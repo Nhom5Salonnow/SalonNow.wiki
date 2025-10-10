@@ -1,4 +1,4 @@
-# MVP Features – Description, User Value, and Justification
+# Các tính năng MVP – Mô tả, Giá trị người dùng và Lý do lựa chọn
 <table>
   <thead>
     <tr>
