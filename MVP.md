@@ -10,8 +10,8 @@
   </thead>
   <tbody>
     <tr>
-      <td><b>Đăng ký / Đăng nhập</b></td>
-      <td>Khách hàng đăng ký hoặc đăng nhập bằng tài khoản Gmail hoặc số điện thoại.</td>
+      <td><b>Đăng ký / Đăng nhập/ Đăng xuất</b></td>
+      <td>Cho phép khách hàng tạo tài khoản, đăng nhập và đăng xuất bằng Gmail hoặc số điện thoại, đồng thời lưu trữ thông tin cá nhân và lịch sử đặt lịch.</td>
       <td>Giúp cá nhân hóa trải nghiệm người dùng, lưu trữ lịch sử đặt lịch hẹn, đảm bảo an toàn khi truy cập.</td>
       <td>Cần thiết để quản lý người dùng và dữ liệu; là nền tảng cho mọi hoạt động khác của ứng dụng.</td>
     </tr>
@@ -55,5 +55,8 @@
 </table>
 
 # Impact–Effort Matrix
-<img width="1920" height="1080" alt="Editorial Markup ImpactEffort Matrix Brainstorm (1)" src="https://github.com/user-attachments/assets/02072f17-86bc-4004-91dc-dbc637d0ac28" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7bfd702e-fd48-4333-a6a8-1f31ea6ce348" />
+
+
+
 
