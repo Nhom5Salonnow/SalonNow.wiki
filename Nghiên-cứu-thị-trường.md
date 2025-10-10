@@ -195,24 +195,25 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
         background-color: #f2f2f2;
         font-weight: bold;
     }
-    td:nth-child(2) ul li, td:nth-child(3) ul li {
-        /* Định dạng cho cột Điểm Mạnh và Điểm Yếu */
-        list-style-type: disc;
-    }
     ul {
         margin: 0;
         padding-left: 20px;
+        list-style-type: disc;
+    }
+    .gap-column {
+        background-color: #ffeaea; /* Màu nền nhẹ cho cột Gaps dễ nhận biết */
     }
 </style>
 
-## Bảng So Sánh Điểm Mạnh và Điểm Yếu của Các Ứng Dụng Tương Tự (Đã Bổ Sung)
+## Bảng So Sánh Điểm Mạnh, Điểm Yếu và Khoảng Trống của Các Ứng Dụng Tương Tự
 
 <table>
   <thead>
     <tr>
       <th>Ứng dụng</th>
       <th>Điểm Mạnh (Strengths)</th>
-      <th>Điểm Yếu (Weaknesses/Gaps)</th>
+      <th>Điểm Yếu (Weaknesses)</th>
+      <th class="gap-column">Khoảng trống/Thiếu sót (Gaps)</th>
     </tr>
   </thead>
   <tbody>
@@ -220,22 +221,24 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
       <td><strong>Vio</strong></td>
       <td>
         <ul>
-          <li>Giao diện <strong>trẻ trung</strong>, nổi bật phần <strong>voucher</strong>.</li>
+          <li>Giao diện <strong>trẻ trung</strong>, nổi bật <strong>voucher</strong>.</li>
           <li>Tính năng đặt lịch và <strong>nhắc nhở mượt mà</strong>.</li>
-          <li>Đặt lịch nhanh chỉ với <strong>3 bước</strong>.</li>
           <li>Có <strong>xác thực qua OTP</strong>.</li>
-          <li>Có giao diện <strong>quản lý</strong> dành cho chủ cửa hàng (đồng bộ dữ liệu, báo cáo).</li>
-          <li>Có hỗ trợ khách hàng (hotline/chat/help).</li>
+          <li>Có giao diện <strong>quản lý</strong> cho chủ cửa hàng (đồng bộ dữ liệu).</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><strong>Không thể hiện đầy đủ thông tin</strong> đặt lịch (nhân viên, đặt cọc).</li>
-          <li><strong>Không cho phép chọn nhân viên.</strong></li>
-          <li><strong>Không có phần đánh giá/review</strong> salon (Tin cậy thấp).</li>
           <li>Tốc độ load trang đôi khi bị <strong>khựng/chậm</strong>.</li>
-          <li><strong>Không có</strong> tính năng linh hoạt khung giờ/gợi ý.</li>
-          <li>Cơ chế giảm hủy/hoãn còn hạn chế (chỉ áp dụng mã ưu đãi).</li>
+          <li>Thiếu thông tin đặt lịch quan trọng.</li>
+        </ul>
+      </td>
+      <td class="gap-column">
+        <ul>
+          <li><strong>Thiếu tính năng quan trọng cho trải nghiệm người dùng:</strong> Không chọn được nhân viên.</li>
+          <li><strong>Thiếu yếu tố tin cậy:</strong> Không có phần đánh giá/review salon.</li>
+          <li><strong>Thiếu cơ chế quản lý hủy/hoãn:</strong> Không có tính năng đặt cọc giữ chỗ.</li>
+          <li><strong>Hạn chế linh hoạt:</strong> Không có tính năng linh hoạt khung giờ/gợi ý.</li>
         </ul>
       </td>
     </tr>
@@ -244,21 +247,23 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
       <td>
         <ul>
           <li>Giao diện <strong>đơn giản, mượt mà</strong>, UI đẹp.</li>
-          <li>Có đầy đủ thông tin salon và <strong>phần đánh giá</strong> (tạo sự tin cậy cao).</li>
-          <li>Có tích hợp tiện ích: <strong>đề xuất</strong> cửa hàng đã xem, <strong>chọn nhân viên</strong>.</li>
+          <li>Có <strong>đánh giá</strong> (tạo sự tin cậy cao), có chọn nhân viên.</li>
+          <li>Có <strong>quản lý danh mục dịch vụ</strong> và linh hoạt khung giờ.</li>
           <li><strong>Dễ sử dụng</strong> (điểm 5/5).</li>
-          <li>Có <strong>quản lý danh mục dịch vụ</strong> (mô tả, thời lượng, giá).</li>
-          <li>Có tính năng linh hoạt khung giờ/gợi ý.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li><strong>Không có mặt ở Việt Nam.</strong></li>
-          <li><strong>Lỗi khi xem lại thông tin</strong> chỗ đặt sau khi đặt.</li>
-          <li><strong>Không cho phép hủy chỗ</strong>.</li>
-          <li><strong>Không có giao diện quản lý</strong> trên app (cho chủ salon/đồng bộ dữ liệu).</li>
+          <li>Bị lỗi khi xem lại thông tin đặt.</li>
           <li>Không có kênh hỗ trợ khách hàng.</li>
-          <li>Không có cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi).</li>
+        </ul>
+      </td>
+      <td class="gap-column">
+        <ul>
+          <li><strong>Thiếu quyền kiểm soát:</strong> Không cho phép hủy chỗ.</li>
+          <li><strong>Thiếu công cụ quản lý Salon:</strong> Không có giao diện quản lý/đồng bộ dữ liệu cho chủ cửa hàng.</li>
+          <li><strong>Thiếu cơ chế giảm hủy/hoãn:</strong> Không có tính năng đặt cọc, ưu đãi.</li>
         </ul>
       </td>
     </tr>
@@ -267,20 +272,23 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
       <td>
         <ul>
           <li>Đặt lịch <strong>đơn giản chỉ với 2 bước</strong>.</li>
-          <li>Có lựa chọn dịch vụ, <strong>nhân viên, thời gian</strong>.</li>
-          <li>Có <strong>phần review</strong> cho từng salon.</li>
-          <li>Có <strong>bản đồ</strong> hiển thị vị trí salon.</li>
+          <li>Có lựa chọn dịch vụ, nhân viên, thời gian.</li>
+          <li>Có <strong>phần review</strong> và bản đồ vị trí.</li>
           <li>Có tính năng nhắc lịch đa kênh.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li>Giao diện <strong>tối thiểu</strong>, không có phần đề xuất.</li>
-          <li><strong>Search engine chậm</strong> (Tốc độ thao tác kém).</li>
-          <li><strong>Không hiển thị giá trước</strong> khi đặt.</li>
-          <li>Tạo sự <strong>tin cậy thấp</strong> (dù có review, theo bảng đánh giá).</li>
-          <li>Không có chức năng chọn loại dịch vụ trước.</li>
+          <li><strong>Search engine chậm</strong>.</li>
+          <li>Giao diện tối thiểu, không có đề xuất.</li>
           <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+      <td class="gap-column">
+        <ul>
+          <li><strong>Thiếu minh bạch giá:</strong> Không hiển thị giá trước khi đặt.</li>
+          <li><strong>Thiếu công cụ quản lý Salon:</strong> Không có đồng bộ dữ liệu quản lý Salon.</li>
+          <li><strong>Hạn chế trải nghiệm:</strong> Không có chức năng chọn loại dịch vụ trước, không có linh hoạt khung giờ.</li>
         </ul>
       </td>
     </tr>
@@ -290,17 +298,21 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
         <ul>
           <li>Giao diện <strong>hiện đại, mượt mà</strong>.</li>
           <li>Có thể tìm kiếm các salon <strong>gần nhất</strong>.</li>
-          <li><strong>Nhắc lịch đa kênh</strong> (có).</li>
-          <li>Có tính năng linh hoạt khung giờ/gợi ý.</li>
-          <li>Có hiển thị giá trước khi đặt.</li>
+          <li>Có hiển thị giá trước khi đặt và nhắc lịch đa kênh.</li>
         </ul>
       </td>
       <td>
         <ul>
-          <li><strong>Không có phần đánh giá</strong> cửa hàng (Thiếu minh bạch/tin cậy thấp).</li>
-          <li><strong>Thiếu các tính năng tối ưu hóa</strong> thông tin đặt lịch.</li>
-          <li><strong>Không có</strong> chức năng chọn loại dịch vụ trước.</li>
+          <li><strong>Không có phần đánh giá</strong> (Tin cậy thấp).</li>
+          <li>Thiếu các tính năng tối ưu hóa thông tin đặt lịch.</li>
           <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+      <td class="gap-column">
+        <ul>
+          <li><strong>Thiếu yếu tố cá nhân hóa:</strong> Không có tùy chọn nhân viên khi đặt lịch.</li>
+          <li><strong>Thiếu công cụ quản lý Salon:</strong> Không có quản lý danh mục dịch vụ hoặc đồng bộ dữ liệu quản lý Salon.</li>
+          <li><strong>Hạn chế tìm kiếm:</strong> Không có chức năng chọn loại dịch vụ trước.</li>
         </ul>
       </td>
     </tr>
@@ -308,22 +320,23 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
       <td><strong>Style Lounge</strong></td>
       <td>
         <ul>
-          <li>Giao diện <strong>tối giản, thiết kế hiện đại</strong>.</li>
-          <li>Cung cấp nhiều lựa chọn <strong>tìm kiếm</strong> (theo dịch vụ, gần nhất, nổi bật).</li>
-          <li>Đặt lịch <strong>nhanh chóng</strong> với 3 bước.</li>
-          <li>Thông tin cửa hàng rõ ràng, có <strong>phần đánh giá</strong> (tạo sự tin cậy cao).</li>
-          <li><strong>Dễ sử dụng</strong> (điểm 5/5).</li>
-          <li>Có chức năng chọn loại dịch vụ trước, chọn nhân viên, linh hoạt khung giờ.</li>
-          <li><strong>Nhắc lịch đa kênh</strong> (có).</li>
+          <li>Giao diện <strong>tối giản, hiện đại</strong>.</li>
+          <li>Nhiều lựa chọn **tìm kiếm ** (dịch vụ, gần nhất, nổi bật).</li>
+          <li>Có <strong>đánh giá</strong> (tạo sự tin cậy cao).</li>
+          <li>**Dễ sử dụng** (điểm 5/5) và có nhắc lịch đa kênh.</li>
         </ul>
       </td>
       <td>
         <ul>
           <li>Chức năng <strong>gợi ý hoạt động kém hiệu quả</strong>.</li>
-          <li><strong>Không hiển thị giá trước</strong> khi đặt.</li>
-          <li><strong>Không có quản lý danh mục dịch vụ</strong>.</li>
-          <li><strong>Không có đồng bộ dữ liệu quản lý salon</strong>.</li>
           <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+      <td class="gap-column">
+        <ul>
+          <li><strong>Thiếu minh bạch giá:</strong> Không hiển thị giá trước khi đặt.</li>
+          <li><strong>Thiếu công cụ quản lý Salon:</strong> Không có quản lý danh mục dịch vụ hoặc đồng bộ dữ liệu quản lý Salon.</li>
+          <li><strong>Không có cơ chế giảm hủy/hoãn.</strong></li>
         </ul>
       </td>
     </tr>
