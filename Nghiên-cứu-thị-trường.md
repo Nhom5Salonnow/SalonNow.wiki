@@ -176,6 +176,161 @@ Nhóm thực hiện sử dụng thử đối với các ứng dụng tương t�
 - Belliata: Đầy đủ các chức năng nhưng chậm, đặt biệt là chức năng tìm kiếm.
 - Salonkee: Giao diện hiện đại, thu hút người dùng, mượt mà nhưng thiếu các tính năng tối ưu hóa thông tin đặt lịch, nhưng không có đánh giá khiến nó thiếu minh bạch
 - Style Lounge: Nhiều chức ăng, giao diện tối giản, tối ưu hóa cho cả tìm kiếm, đặt lịch dễ dàng. Chức năng gợi ý hoạt động kém hiệu quả.
+
+
+<style>
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+        font-family: Arial, sans-serif;
+    }
+    th, td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+        vertical-align: top;
+    }
+    th {
+        background-color: #f2f2f2;
+        font-weight: bold;
+    }
+    td:nth-child(2) ul li, td:nth-child(3) ul li {
+        /* Định dạng cho cột Điểm Mạnh và Điểm Yếu */
+        list-style-type: disc;
+    }
+    ul {
+        margin: 0;
+        padding-left: 20px;
+    }
+</style>
+
+## Bảng So Sánh Điểm Mạnh và Điểm Yếu của Các Ứng Dụng Tương Tự (Đã Bổ Sung)
+
+<table>
+  <thead>
+    <tr>
+      <th>Ứng dụng</th>
+      <th>Điểm Mạnh (Strengths)</th>
+      <th>Điểm Yếu (Weaknesses/Gaps)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Vio</strong></td>
+      <td>
+        <ul>
+          <li>Giao diện <strong>trẻ trung</strong>, nổi bật phần <strong>voucher</strong>.</li>
+          <li>Tính năng đặt lịch và <strong>nhắc nhở mượt mà</strong>.</li>
+          <li>Đặt lịch nhanh chỉ với <strong>3 bước</strong>.</li>
+          <li>Có <strong>xác thực qua OTP</strong>.</li>
+          <li>Có giao diện <strong>quản lý</strong> dành cho chủ cửa hàng (đồng bộ dữ liệu, báo cáo).</li>
+          <li>Có hỗ trợ khách hàng (hotline/chat/help).</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li><strong>Không thể hiện đầy đủ thông tin</strong> đặt lịch (nhân viên, đặt cọc).</li>
+          <li><strong>Không cho phép chọn nhân viên.</strong></li>
+          <li><strong>Không có phần đánh giá/review</strong> salon (Tin cậy thấp).</li>
+          <li>Tốc độ load trang đôi khi bị <strong>khựng/chậm</strong>.</li>
+          <li><strong>Không có</strong> tính năng linh hoạt khung giờ/gợi ý.</li>
+          <li>Cơ chế giảm hủy/hoãn còn hạn chế (chỉ áp dụng mã ưu đãi).</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Fresha</strong></td>
+      <td>
+        <ul>
+          <li>Giao diện <strong>đơn giản, mượt mà</strong>, UI đẹp.</li>
+          <li>Có đầy đủ thông tin salon và <strong>phần đánh giá</strong> (tạo sự tin cậy cao).</li>
+          <li>Có tích hợp tiện ích: <strong>đề xuất</strong> cửa hàng đã xem, <strong>chọn nhân viên</strong>.</li>
+          <li><strong>Dễ sử dụng</strong> (điểm 5/5).</li>
+          <li>Có <strong>quản lý danh mục dịch vụ</strong> (mô tả, thời lượng, giá).</li>
+          <li>Có tính năng linh hoạt khung giờ/gợi ý.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li><strong>Không có mặt ở Việt Nam.</strong></li>
+          <li><strong>Lỗi khi xem lại thông tin</strong> chỗ đặt sau khi đặt.</li>
+          <li><strong>Không cho phép hủy chỗ</strong>.</li>
+          <li><strong>Không có giao diện quản lý</strong> trên app (cho chủ salon/đồng bộ dữ liệu).</li>
+          <li>Không có kênh hỗ trợ khách hàng.</li>
+          <li>Không có cơ chế giảm hủy/hoãn (đặt cọc, ưu đãi).</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Belliata</strong></td>
+      <td>
+        <ul>
+          <li>Đặt lịch <strong>đơn giản chỉ với 2 bước</strong>.</li>
+          <li>Có lựa chọn dịch vụ, <strong>nhân viên, thời gian</strong>.</li>
+          <li>Có <strong>phần review</strong> cho từng salon.</li>
+          <li>Có <strong>bản đồ</strong> hiển thị vị trí salon.</li>
+          <li>Có tính năng nhắc lịch đa kênh.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Giao diện <strong>tối thiểu</strong>, không có phần đề xuất.</li>
+          <li><strong>Search engine chậm</strong> (Tốc độ thao tác kém).</li>
+          <li><strong>Không hiển thị giá trước</strong> khi đặt.</li>
+          <li>Tạo sự <strong>tin cậy thấp</strong> (dù có review, theo bảng đánh giá).</li>
+          <li>Không có chức năng chọn loại dịch vụ trước.</li>
+          <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Salonkee</strong></td>
+      <td>
+        <ul>
+          <li>Giao diện <strong>hiện đại, mượt mà</strong>.</li>
+          <li>Có thể tìm kiếm các salon <strong>gần nhất</strong>.</li>
+          <li><strong>Nhắc lịch đa kênh</strong> (có).</li>
+          <li>Có tính năng linh hoạt khung giờ/gợi ý.</li>
+          <li>Có hiển thị giá trước khi đặt.</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li><strong>Không có phần đánh giá</strong> cửa hàng (Thiếu minh bạch/tin cậy thấp).</li>
+          <li><strong>Thiếu các tính năng tối ưu hóa</strong> thông tin đặt lịch.</li>
+          <li><strong>Không có</strong> chức năng chọn loại dịch vụ trước.</li>
+          <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Style Lounge</strong></td>
+      <td>
+        <ul>
+          <li>Giao diện <strong>tối giản, thiết kế hiện đại</strong>.</li>
+          <li>Cung cấp nhiều lựa chọn <strong>tìm kiếm</strong> (theo dịch vụ, gần nhất, nổi bật).</li>
+          <li>Đặt lịch <strong>nhanh chóng</strong> với 3 bước.</li>
+          <li>Thông tin cửa hàng rõ ràng, có <strong>phần đánh giá</strong> (tạo sự tin cậy cao).</li>
+          <li><strong>Dễ sử dụng</strong> (điểm 5/5).</li>
+          <li>Có chức năng chọn loại dịch vụ trước, chọn nhân viên, linh hoạt khung giờ.</li>
+          <li><strong>Nhắc lịch đa kênh</strong> (có).</li>
+        </ul>
+      </td>
+      <td>
+        <ul>
+          <li>Chức năng <strong>gợi ý hoạt động kém hiệu quả</strong>.</li>
+          <li><strong>Không hiển thị giá trước</strong> khi đặt.</li>
+          <li><strong>Không có quản lý danh mục dịch vụ</strong>.</li>
+          <li><strong>Không có đồng bộ dữ liệu quản lý salon</strong>.</li>
+          <li>Không có kênh hỗ trợ khách hàng.</li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
 - Các app trên cũng được thiết kế phục vụ cho nhu cầu mà nhóm hướng đến, tuy nhiên những thiếu sót của cả hai app lại ảnh hưởng một phần đến trải nghiệm của người dùng. Vì đây là hai úng dụng tốt nhất mà nhóm tìm thấy được trên cửa hàng ứng dụng, nên nhóm lựa chọn việc kết hợp những insign từ khảo sát với những ưu điểm của hai dứng dụng này để tạo nên một ứng dụng mới hoàn toàn tích hợp đầy đủ tính năng nhưng vẫn đảm bảo trải nghiệm mượt mà và dễ sử dụng nhất.
 
 **Kết luận:**
