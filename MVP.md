@@ -55,7 +55,8 @@
 </table>
 
 # Impact–Effort Matrix
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7bfd702e-fd48-4333-a6a8-1f31ea6ce348" />
+<img width="1920" height="1080" alt="Editorial Markup ImpactEffort Matrix Brainstorm (1)" src="https://github.com/user-attachments/assets/ded158e8-3fff-4808-b3da-bb2c3352bdff" />
+
 
 
 
