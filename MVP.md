@@ -52,4 +52,5 @@
     </tr>
   </tbody>
 </table>
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/cd001321-ce55-448a-a60b-2309812246fb" />
+<img width="1920" height="1080" alt="Editorial Markup ImpactEffort Matrix Brainstorm (1)" src="https://github.com/user-attachments/assets/02072f17-86bc-4004-91dc-dbc637d0ac28" />
+
