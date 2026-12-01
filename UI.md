@@ -1,0 +1,1 @@
+Link Figma UI: https://www.figma.com/design/EGjDDf4ZdTd6Tpo6lnO2t3/salon-figma-design--Community-?node-id=0-1&t=UoV2dXWSu0MMb7IJ-1
